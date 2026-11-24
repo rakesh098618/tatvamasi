@@ -207,7 +207,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       {
         // Names 94–108 added at the user's request to complete the 108-name selection.
         // Source: https://siddhivinayakdevsthan.org/108NameOfGanesha.aspx
-        title: 'శ్రీ వినాయక అష్టోత్తర శత నామావళి (108)',
+                title: 'శ్రీ వినాయక అష్టోత్తర శత నామావళి (108)',
         description: 'ప్రతి నామానికి పుష్పము లేదా అక్షతలను సమర్పించవలెను',
         mantras: [
           {
@@ -297,458 +297,458 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "gp-ash-18",
-            "telugu": "18. ఓం మహోదరాయ నమః",
-            "transliteration": "18. Om Mahodaraya Namah"
+            "telugu": "18. ఓం వక్రతుండాయ నమః",
+            "transliteration": "18. Om Vakratundaya Namah"
           },
           {
             "id": "gp-ash-19",
-            "telugu": "19. ఓం మదోత్కటాయ నమః",
-            "transliteration": "19. Om Madotkataya Namah"
+            "telugu": "19. ఓం శూర్పకర్ణాయ నమః",
+            "transliteration": "19. Om Shurpakarnaya Namah"
           },
           {
             "id": "gp-ash-20",
-            "telugu": "20. ఓం మంత్రిణే నమః",
-            "transliteration": "20. Om Mantrine Namah"
+            "telugu": "20. ఓం మహోదరాయ నమః",
+            "transliteration": "20. Om Mahodaraya Namah"
           },
           {
             "id": "gp-ash-21",
-            "telugu": "21. ఓం మహావీరాయ నమః",
-            "transliteration": "21. Om Mahaveeraya Namah"
+            "telugu": "21. ఓం మదోత్కటాయ నమః",
+            "transliteration": "21. Om Madotkataya Namah"
           },
           {
             "id": "gp-ash-22",
-            "telugu": "22. ఓం మంగళ స్వరాయ నమః",
-            "transliteration": "22. Om Mangala Svaraya Namah"
+            "telugu": "22. ఓం మంత్రిణే నమః",
+            "transliteration": "22. Om Mantrine Namah"
           },
           {
             "id": "gp-ash-23",
-            "telugu": "23. ఓం ప్రమథాయ నమః",
-            "transliteration": "23. Om Pramathaya Namah"
+            "telugu": "23. ఓం మహావీరాయ నమః",
+            "transliteration": "23. Om Mahaveeraya Namah"
           },
           {
             "id": "gp-ash-24",
-            "telugu": "24. ఓం ప్రథమాయ నమః",
-            "transliteration": "24. Om Prathamaya Namah"
+            "telugu": "24. ఓం మంగళ స్వరాయ నమః",
+            "transliteration": "24. Om Mangala Svaraya Namah"
           },
           {
             "id": "gp-ash-25",
-            "telugu": "25. ఓం ప్రాజ్ఞాయ నమః",
-            "transliteration": "25. Om Prajnaya Namah"
+            "telugu": "25. ఓం ప్రమధాయ నమః",
+            "transliteration": "25. Om Pramadhaya Namah"
           },
           {
             "id": "gp-ash-26",
-            "telugu": "26. ఓం విఘ్నకర్త్రే నమః",
-            "transliteration": "26. Om Vighnakartre Namah"
+            "telugu": "26. ఓం ప్రథమాయ నమః",
+            "transliteration": "26. Om Prathamaya Namah"
           },
           {
             "id": "gp-ash-27",
-            "telugu": "27. ఓం విఘ్నహంత్రే నమః",
-            "transliteration": "27. Om Vighnahantre Namah"
+            "telugu": "27. ఓం ప్రాజ్ఞాయ నమః",
+            "transliteration": "27. Om Prajnaya Namah"
           },
           {
             "id": "gp-ash-28",
-            "telugu": "28. ఓం విశ్వ నేత్రే నమః",
-            "transliteration": "28. Om Vishva Netre Namah"
+            "telugu": "28. ఓం విఘ్నకర్త్రే నమః",
+            "transliteration": "28. Om Vighnakartre Namah"
           },
           {
             "id": "gp-ash-29",
-            "telugu": "29. ఓం విరాట్పతయే నమః",
-            "transliteration": "29. Om Viratpataye Namah"
+            "telugu": "29. ఓం విఘ్నహంత్రే నమః",
+            "transliteration": "29. Om Vighnahantre Namah"
           },
           {
             "id": "gp-ash-30",
-            "telugu": "30. ఓం శ్రీపతయే నమః",
-            "transliteration": "30. Om Sreepataye Namah"
+            "telugu": "30. ఓం విశ్వ నేత్రే నమః",
+            "transliteration": "30. Om Vishva Netre Namah"
           },
           {
             "id": "gp-ash-31",
-            "telugu": "31. ఓం కృతినే నమః",
-            "transliteration": "31. Om Kritine Namah"
+            "telugu": "31. ఓం విరాట్పతయే నమః",
+            "transliteration": "31. Om Viratpataye Namah"
           },
           {
             "id": "gp-ash-32",
-            "telugu": "32. ఓం వాక్పతయే నమః",
-            "transliteration": "32. Om Vakpataye Namah"
+            "telugu": "32. ఓం శ్రీపతయే నమః",
+            "transliteration": "32. Om Shripataye Namah"
           },
           {
             "id": "gp-ash-33",
-            "telugu": "33. ఓం శృంగారిణే నమః",
-            "transliteration": "33. Om Shringarine Namah"
+            "telugu": "33. ఓం కృతినే నమః",
+            "transliteration": "33. Om Kritine Namah"
           },
           {
             "id": "gp-ash-34",
-            "telugu": "34. ఓం ఆశ్రిత వత్సలాయ నమః",
-            "transliteration": "34. Om Ashrita Vatsalaya Namah"
+            "telugu": "34. ఓం వాక్పతయే నమః",
+            "transliteration": "34. Om Vakpataye Namah"
           },
           {
             "id": "gp-ash-35",
-            "telugu": "35. ఓం శివప్రియాయ నమః",
-            "transliteration": "35. Om Shivapriyaya Namah"
+            "telugu": "35. ఓం శృంగారిణే నమః",
+            "transliteration": "35. Om Shringarine Namah"
           },
           {
             "id": "gp-ash-36",
-            "telugu": "36. ఓం శీఘ్రకారిణే నమః",
-            "transliteration": "36. Om Sheeghrakarine Namah"
+            "telugu": "36. ఓం ఆశ్రిత వత్సలాయ నమః",
+            "transliteration": "36. Om Ashrita Vatsalaya Namah"
           },
           {
             "id": "gp-ash-37",
-            "telugu": "37. ఓం శాశ్వతాయ నమః",
-            "transliteration": "37. Om Shashvataya Namah"
+            "telugu": "37. ఓం శివప్రియాయ నమః",
+            "transliteration": "37. Om Shivapriyaya Namah"
           },
           {
             "id": "gp-ash-38",
-            "telugu": "38. ఓం భవాయ నమః",
-            "transliteration": "38. Om Bhavaya Namah"
+            "telugu": "38. ఓం శీఘ్రకారిణే నమః",
+            "transliteration": "38. Om Sheeghrakarine Namah"
           },
           {
             "id": "gp-ash-39",
-            "telugu": "39. ఓం బలోత్థితాయ నమః",
-            "transliteration": "39. Om Balotthitaya Namah"
+            "telugu": "39. ఓం శాశ్వతాయ నమః",
+            "transliteration": "39. Om Shashvataya Namah"
           },
           {
             "id": "gp-ash-40",
-            "telugu": "40. ఓం భవాత్మజాయ నమః",
-            "transliteration": "40. Om Bhavatmajaya Namah"
+            "telugu": "40. ఓం భవాయ నమః",
+            "transliteration": "40. Om Bhavaya Namah"
           },
           {
             "id": "gp-ash-41",
-            "telugu": "41. ఓం పురాణ పురుషాయ నమః",
-            "transliteration": "41. Om Purana Purushaya Namah"
+            "telugu": "41. ఓం బలోత్థితాయ నమః",
+            "transliteration": "41. Om Balotthitaya Namah"
           },
           {
             "id": "gp-ash-42",
-            "telugu": "42. ఓం పూష్ణే నమః",
-            "transliteration": "42. Om Pushne Namah"
+            "telugu": "42. ఓం భవాత్మజాయ నమః",
+            "transliteration": "42. Om Bhavatmajaya Namah"
           },
           {
             "id": "gp-ash-43",
-            "telugu": "43. ఓం ప్రభవే నమః",
-            "transliteration": "43. Om Prabhave Namah"
+            "telugu": "43. ఓం పురాణ పురుషాయ నమః",
+            "transliteration": "43. Om Purana Purushaya Namah"
           },
           {
             "id": "gp-ash-44",
-            "telugu": "44. ఓం పుష్కరోత్క్షిప్తాయ నమః",
-            "transliteration": "44. Om Pushkarotkshiptaya Namah"
+            "telugu": "44. ఓం పూష్ణే నమః",
+            "transliteration": "44. Om Pushne Namah"
           },
           {
             "id": "gp-ash-45",
-            "telugu": "45. ఓం అగ్రగణ్యాయ నమః",
-            "transliteration": "45. Om Agraganyaya Namah"
+            "telugu": "45. ఓం ప్రభవే నమః",
+            "transliteration": "45. Om Prabhave Namah"
           },
           {
             "id": "gp-ash-46",
-            "telugu": "46. ఓం అగ్రపూజ్యాయ నమః",
-            "transliteration": "46. Om Agrapujyaya Namah"
+            "telugu": "46. ఓం పుష్కరోక్షిప్తాయ నమః",
+            "transliteration": "46. Om Pushkarokshiptaya Namah"
           },
           {
             "id": "gp-ash-47",
-            "telugu": "47. ఓం అగ్రగామినే నమః",
-            "transliteration": "47. Om Agragamine Namah"
+            "telugu": "47. ఓం అగ్రగణ్యాయ నమః",
+            "transliteration": "47. Om Agraganyaya Namah"
           },
           {
             "id": "gp-ash-48",
-            "telugu": "48. ఓం నేత్ర కృతే నమః",
-            "transliteration": "48. Om Netra Krite Namah"
+            "telugu": "48. ఓం అగ్రపూజ్యాయ నమః",
+            "transliteration": "48. Om Agrapujyaya Namah"
           },
           {
             "id": "gp-ash-49",
-            "telugu": "49. ఓం చామీకర ప్రభాయ నమః",
-            "transliteration": "49. Om Chamikara Prabhaya Namah"
+            "telugu": "49. ఓం అగ్రగామినే నమః",
+            "transliteration": "49. Om Agragamine Namah"
           },
           {
             "id": "gp-ash-50",
-            "telugu": "50. ఓం సర్వాయ నమః",
-            "transliteration": "50. Om Sarvaya Namah"
+            "telugu": "50. ఓం నేత్ర కృతే నమః",
+            "transliteration": "50. Om Netra Krite Namah"
           },
           {
             "id": "gp-ash-51",
-            "telugu": "51. ఓం సర్వోపన్యాసాయ నమః",
-            "transliteration": "51. Om Sarvopanyasaya Namah"
+            "telugu": "51. ఓం చామీకర ప్రభాయ నమః",
+            "transliteration": "51. Om Chameekara Prabhaya Namah"
           },
           {
             "id": "gp-ash-52",
-            "telugu": "52. ఓం సర్వ కర్త్రే నమః",
-            "transliteration": "52. Om Sarva Kartre Namah"
+            "telugu": "52. ఓం సర్వాయ నమః",
+            "transliteration": "52. Om Sarvaya Namah"
           },
           {
             "id": "gp-ash-53",
-            "telugu": "53. ఓం సర్వనేత్రే నమః",
-            "transliteration": "53. Om Sarvanetre Namah"
+            "telugu": "53. ఓం సర్వోపన్యాసాయ నమః",
+            "transliteration": "53. Om Sarvopanyasaya Namah"
           },
           {
             "id": "gp-ash-54",
-            "telugu": "54. ఓం సర్వసిద్ధి ప్రదాయ నమః",
-            "transliteration": "54. Om Sarvasiddhi Pradaya Namah"
+            "telugu": "54. ఓం సర్వ కర్త్రే నమః",
+            "transliteration": "54. Om Sarva Kartre Namah"
           },
           {
             "id": "gp-ash-55",
-            "telugu": "55. ఓం పంచహస్తాయ నమః",
-            "transliteration": "55. Om Panchahastaya Namah"
+            "telugu": "55. ఓం సర్వనేత్రే నమః",
+            "transliteration": "55. Om Sarvanetre Namah"
           },
           {
             "id": "gp-ash-56",
-            "telugu": "56. ఓం సర్వ నిధయే నమః",
-            "transliteration": "56. Om Sarva Nidhaye Namah"
+            "telugu": "56. ఓం సర్వసిద్ధి ప్రదాయ నమః",
+            "transliteration": "56. Om Sarvasiddhi Pradaya Namah"
           },
           {
             "id": "gp-ash-57",
-            "telugu": "57. ఓం పార్వతీనందనాయ నమః",
-            "transliteration": "57. Om Parvatinandanaya Namah"
+            "telugu": "57. ఓం పంచహస్తాయ నమః",
+            "transliteration": "57. Om Panchahastaya Namah"
           },
           {
             "id": "gp-ash-58",
-            "telugu": "58. ఓం కుమార గురవే నమః",
-            "transliteration": "58. Om Kumara Gurave Namah"
+            "telugu": "58. ఓం సర్వ సిద్ధయే నమః",
+            "transliteration": "58. Om Sarva Siddhaye Namah"
           },
           {
             "id": "gp-ash-59",
-            "telugu": "59. ఓం అక్షోభ్యాయ నమః",
-            "transliteration": "59. Om Akshobhyaya Namah"
+            "telugu": "59. ఓం పార్వతీనందనాయ నమః",
+            "transliteration": "59. Om Parvatinandanaya Namah"
           },
           {
             "id": "gp-ash-60",
-            "telugu": "60. ఓం కుంజరాసుర భంజనాయ నమః",
-            "transliteration": "60. Om Kunjarasura Bhanjanaya Namah"
+            "telugu": "60. ఓం కుమార గురవే నమః",
+            "transliteration": "60. Om Kumara Gurave Namah"
           },
           {
             "id": "gp-ash-61",
-            "telugu": "61. ఓం ప్రమోదాయ నమః",
-            "transliteration": "61. Om Pramodaya Namah"
+            "telugu": "61. ఓం అక్షోభ్యాయ నమః",
+            "transliteration": "61. Om Akshobhyaya Namah"
           },
           {
             "id": "gp-ash-62",
-            "telugu": "62. ఓం మోదకప్రియాయ నమః",
-            "transliteration": "62. Om Modakapriyaya Namah"
+            "telugu": "62. ఓం కుంజరాసుర భంజనాయ నమః",
+            "transliteration": "62. Om Kunjarasura Bhanjanaya Namah"
           },
           {
             "id": "gp-ash-63",
-            "telugu": "63. ఓం కాంతిమతే నమః",
-            "transliteration": "63. Om Kantimate Namah"
+            "telugu": "63. ఓం ప్రమోదాయ నమః",
+            "transliteration": "63. Om Pramodaya Namah"
           },
           {
             "id": "gp-ash-64",
-            "telugu": "64. ఓం ధృతిమతే నమః",
-            "transliteration": "64. Om Dhritimate Namah"
+            "telugu": "64. ఓం మోదకప్రియాయ నమః",
+            "transliteration": "64. Om Modakapriyaya Namah"
           },
           {
             "id": "gp-ash-65",
-            "telugu": "65. ఓం కామినే నమః",
-            "transliteration": "65. Om Kamine Namah"
+            "telugu": "65. ఓం కాంతిమతే నమః",
+            "transliteration": "65. Om Kantimate Namah"
           },
           {
             "id": "gp-ash-66",
-            "telugu": "66. ఓం కపిత్థఫల ప్రియాయ నమః",
-            "transliteration": "66. Om Kapitthaphala Priyaya Namah"
+            "telugu": "66. ఓం ధృతిమతే నమః",
+            "transliteration": "66. Om Dhritimate Namah"
           },
           {
             "id": "gp-ash-67",
-            "telugu": "67. ఓం బ్రహ్మచారిణే నమః",
-            "transliteration": "67. Om Brahmacharine Namah"
+            "telugu": "67. ఓం కామినే నమః",
+            "transliteration": "67. Om Kamine Namah"
           },
           {
             "id": "gp-ash-68",
-            "telugu": "68. ఓం బ్రహ్మవిద్యావిభవే నమః",
-            "transliteration": "68. Om Brahmavidyavibhave Namah"
+            "telugu": "68. ఓం కపిత్థఫల ప్రియాయ నమః",
+            "transliteration": "68. Om Kapitthaphala Priyaya Namah"
           },
           {
             "id": "gp-ash-69",
-            "telugu": "69. ఓం జిష్ణవే నమః",
-            "transliteration": "69. Om Jishnave Namah"
+            "telugu": "69. ఓం బ్రహ్మచారిణే నమః",
+            "transliteration": "69. Om Brahmacharine Namah"
           },
           {
             "id": "gp-ash-70",
-            "telugu": "70. ఓం విష్ణుప్రియాయ నమః",
-            "transliteration": "70. Om Vishnupriyaya Namah"
+            "telugu": "70. ఓం బ్రహ్మవిద్యాదిదానభువే నమః",
+            "transliteration": "70. Om Brahmavidyadidanabhuve Namah"
           },
           {
             "id": "gp-ash-71",
-            "telugu": "71. ఓం భక్త జీవితాయ నమః",
-            "transliteration": "71. Om Bhakta Jivitaya Namah"
+            "telugu": "71. ఓం జిష్ణవే నమః",
+            "transliteration": "71. Om Jishnave Namah"
           },
           {
             "id": "gp-ash-72",
-            "telugu": "72. ఓం జితి మన్మథాయ నమః",
-            "transliteration": "72. Om Jiti Manmathaya Namah"
+            "telugu": "72. ఓం విష్ణుప్రియాయ నమః",
+            "transliteration": "72. Om Vishnupriyaya Namah"
           },
           {
             "id": "gp-ash-73",
-            "telugu": "73. ఓం ఐశ్వర్య కారణాయ నమః",
-            "transliteration": "73. Om Aishvarya Karanaya Namah"
+            "telugu": "73. ఓం భక్త జీవితాయ నమః",
+            "transliteration": "73. Om Bhakta Jeevitaya Namah"
           },
           {
             "id": "gp-ash-74",
-            "telugu": "74. ఓం జ్యాయసే నమః",
-            "transliteration": "74. Om Jyayase Namah"
+            "telugu": "74. ఓం జితమన్మథాయ నమః",
+            "transliteration": "74. Om Jitamanmathaya Namah"
           },
           {
             "id": "gp-ash-75",
-            "telugu": "75. ఓం యక్షకిన్నర సేవితాయ నమః",
-            "transliteration": "75. Om Yakshakinnara Sevitaya Namah"
+            "telugu": "75. ఓం ఐశ్వర్య కారణాయ నమః",
+            "transliteration": "75. Om Aishwarya Karanaya Namah"
           },
           {
             "id": "gp-ash-76",
-            "telugu": "76. ఓం గంగా సుతాయ నమః",
-            "transliteration": "76. Om Ganga Sutaya Namah"
+            "telugu": "76. ఓం జ్యాయసే నమః",
+            "transliteration": "76. Om Jyayase Namah"
           },
           {
             "id": "gp-ash-77",
-            "telugu": "77. ఓం గణాధీశాయ నమః",
-            "transliteration": "77. Om Ganadhishaya Namah"
+            "telugu": "77. ఓం యక్షకిన్నర సేవితాయ నమః",
+            "transliteration": "77. Om Yakshakinnara Sevitaya Namah"
           },
           {
             "id": "gp-ash-78",
-            "telugu": "78. ఓం గంభీర నినదాయ నమః",
-            "transliteration": "78. Om Gambhira Ninadaya Namah"
+            "telugu": "78. ఓం గంగా సుతాయ నమః",
+            "transliteration": "78. Om Ganga Sutaya Namah"
           },
           {
             "id": "gp-ash-79",
-            "telugu": "79. ఓం వటవే నమః",
-            "transliteration": "79. Om Vatave Namah"
+            "telugu": "79. ఓం గణాధీశాయ నమః",
+            "transliteration": "79. Om Ganadheeshaya Namah"
           },
           {
             "id": "gp-ash-80",
-            "telugu": "80. ఓం అభీష్ట వరదాయినే నమః",
-            "transliteration": "80. Om Abhishta Varadayine Namah"
+            "telugu": "80. ఓం గంభీర నినాదాయ నమః",
+            "transliteration": "80. Om Gambheera Ninadaya Namah"
           },
           {
             "id": "gp-ash-81",
-            "telugu": "81. ఓం జ్యోతిషే నమః",
-            "transliteration": "81. Om Jyotishe Namah"
+            "telugu": "81. ఓం వటవే నమః",
+            "transliteration": "81. Om Vatave Namah"
           },
           {
             "id": "gp-ash-82",
-            "telugu": "82. ఓం భక్త నిధయే నమః",
-            "transliteration": "82. Om Bhakta Nidhaye Namah"
+            "telugu": "82. ఓం అభీష్ట వరదాయినే నమః",
+            "transliteration": "82. Om Abheeshta Varadayine Namah"
           },
           {
             "id": "gp-ash-83",
-            "telugu": "83. ఓం భావ గమ్యాయ నమః",
-            "transliteration": "83. Om Bhava Gamyaya Namah"
+            "telugu": "83. ఓం జ్యోతిషే నమః",
+            "transliteration": "83. Om Jyotishe Namah"
           },
           {
             "id": "gp-ash-84",
-            "telugu": "84. ఓం మంగళ ప్రదాయ నమః",
-            "transliteration": "84. Om Mangala Pradaya Namah"
+            "telugu": "84. ఓం భక్త నిధయే నమః",
+            "transliteration": "84. Om Bhakta Nidhaye Namah"
           },
           {
             "id": "gp-ash-85",
-            "telugu": "85. ఓం విశ్వరక్షాకృతే నమః",
-            "transliteration": "85. Om Vishvarakshakrite Namah"
+            "telugu": "85. ఓం భావ గమ్యాయ నమః",
+            "transliteration": "85. Om Bhava Gamyaya Namah"
           },
           {
             "id": "gp-ash-86",
-            "telugu": "86. ఓం కళ్యాణ గురవే నమః",
-            "transliteration": "86. Om Kalyana Gurave Namah"
+            "telugu": "86. ఓం మంగళ ప్రదాయ నమః",
+            "transliteration": "86. Om Mangala Pradaya Namah"
           },
           {
             "id": "gp-ash-87",
-            "telugu": "87. ఓం ఉన్మత్త వేషాయ నమః",
-            "transliteration": "87. Om Unmatta Veshaya Namah"
+            "telugu": "87. ఓం అవ్యక్తాయ నమః",
+            "transliteration": "87. Om Avyaktaya Namah"
           },
           {
             "id": "gp-ash-88",
-            "telugu": "88. ఓం అపరాజితే నమః",
-            "transliteration": "88. Om Aparajite Namah"
+            "telugu": "88. ఓం అప్రాకృత పరాక్రమాయ నమః",
+            "transliteration": "88. Om Aprakrita Parakramaya Namah"
           },
           {
             "id": "gp-ash-89",
-            "telugu": "89. ఓం సమస్త జగదాధారాయ నమః",
-            "transliteration": "89. Om Samasta Jagadadharaya Namah"
+            "telugu": "89. ఓం సత్య ధర్మిణే నమః",
+            "transliteration": "89. Om Satya Dharmine Namah"
           },
           {
             "id": "gp-ash-90",
-            "telugu": "90. ఓం సర్వైశ్వర్య ప్రదాయ నమః",
-            "transliteration": "90. Om Sarvaishvarya Pradaya Namah"
+            "telugu": "90. ఓం సఖ్యే నమః",
+            "transliteration": "90. Om Sakhye Namah"
           },
           {
             "id": "gp-ash-91",
-            "telugu": "91. ఓం ఏకదంతాయ నమః",
-            "transliteration": "91. Om Ekadantaya Namah"
+            "telugu": "91. ఓం సరసాంబు నిధయే నమః",
+            "transliteration": "91. Om Sarasambu Nidhaye Namah"
           },
           {
             "id": "gp-ash-92",
-            "telugu": "92. ఓం శ్రీ విఘ్నేశ్వరాయ నమః",
-            "transliteration": "92. Om Shri Vighneshvaraya Namah"
+            "telugu": "92. ఓం మహేశాయ నమః",
+            "transliteration": "92. Om Maheshaya Namah"
           },
           {
             "id": "gp-ash-93",
-            "telugu": "93. ఓం శ్రీ హారిద్రాగణపతయే నమః",
-            "transliteration": "93. Om Shri Haridraganapataye Namah"
+            "telugu": "93. ఓం దివ్యాంగాయ నమః",
+            "transliteration": "93. Om Divyangaya Namah"
           },
           {
             "id": "gp-ash-94",
-            "telugu": "94. ఓం వక్రతుండాయ నమః",
-            "transliteration": "94. Om Vakratundaya Namah"
+            "telugu": "94. ఓం మణికాంకిణీ మేఖలాయ నమః",
+            "transliteration": "94. Om Manikankini Mekhalaya Namah"
           },
           {
             "id": "gp-ash-95",
-            "telugu": "95. ఓం లంబోదరాయ నమః",
-            "transliteration": "95. Om Lambodaraya Namah"
+            "telugu": "95. ఓం సమస్త దేవతా మూర్తయే నమః",
+            "transliteration": "95. Om Samasta Devata Murtaye Namah"
           },
           {
             "id": "gp-ash-96",
-            "telugu": "96. ఓం గజవక్త్రాయ నమః",
-            "transliteration": "96. Om Gajavaktraya Namah"
+            "telugu": "96. ఓం సహిష్ణవే నమః",
+            "transliteration": "96. Om Sahishnave Namah"
           },
           {
             "id": "gp-ash-97",
-            "telugu": "97. ఓం శూర్పకర్ణాయ నమః",
-            "transliteration": "97. Om Shurpakarnaya Namah"
+            "telugu": "97. ఓం సతతోత్థితాయ నమః",
+            "transliteration": "97. Om Satatotthitaya Namah"
           },
           {
             "id": "gp-ash-98",
-            "telugu": "98. ఓం గౌరీసుతాయ నమః",
-            "transliteration": "98. Om Gaurisutaya Namah"
+            "telugu": "98. ఓం విఘాత కారిణే నమః",
+            "transliteration": "98. Om Vighata Karine Namah"
           },
           {
             "id": "gp-ash-99",
-            "telugu": "99. ఓం ఉమాపుత్రాయ నమః",
-            "transliteration": "99. Om Umaputraya Namah"
+            "telugu": "99. ఓం విశ్వదృశే నమః",
+            "transliteration": "99. Om Vishvadrushe Namah"
           },
           {
             "id": "gp-ash-100",
-            "telugu": "100. ఓం గణపతయే నమః",
-            "transliteration": "100. Om Ganapataye Namah"
+            "telugu": "100. ఓం విశ్వరక్షాకృతే నమః",
+            "transliteration": "100. Om Vishvarakshakrite Namah"
           },
           {
             "id": "gp-ash-101",
-            "telugu": "101. ఓం బాలగణపతయే నమః",
-            "transliteration": "101. Om Balaganapataye Namah"
+            "telugu": "101. ఓం కల్యాణ గురవే నమః",
+            "transliteration": "101. Om Kalyana Gurave Namah"
           },
           {
             "id": "gp-ash-102",
-            "telugu": "102. ఓం మహాగణపతయే నమః",
-            "transliteration": "102. Om Mahaganapataye Namah"
+            "telugu": "102. ఓం ఉన్నత వేషాయ నమః",
+            "transliteration": "102. Om Unnata Veshaya Namah"
           },
           {
             "id": "gp-ash-103",
-            "telugu": "103. ఓం సిద్ధివినాయకాయ నమః",
-            "transliteration": "103. Om Siddhivinayakaya Namah"
+            "telugu": "103. ఓం అపరాజితే నమః",
+            "transliteration": "103. Om Aparajite Namah"
           },
           {
             "id": "gp-ash-104",
-            "telugu": "104. ఓం కపిలాయ నమః",
-            "transliteration": "104. Om Kapilaya Namah"
+            "telugu": "104. ఓం సమస్త జగదాధారాయ నమః",
+            "transliteration": "104. Om Samasta Jagadadharaya Namah"
           },
           {
             "id": "gp-ash-105",
-            "telugu": "105. ఓం బుద్ధిప్రియాయ నమః",
-            "transliteration": "105. Om Buddhipriyaya Namah"
+            "telugu": "105. ఓం సర్వైశ్వర్య ప్రదాయ నమః",
+            "transliteration": "105. Om Sarvaishvarya Pradaya Namah"
           },
           {
             "id": "gp-ash-106",
-            "telugu": "106. ఓం చతుర్భుజాయ నమః",
-            "transliteration": "106. Om Chaturbhujaya Namah"
+            "telugu": "106. ఓం ఏకదంతాయ నమః",
+            "transliteration": "106. Om Ekadantaya Namah"
           },
           {
             "id": "gp-ash-107",
-            "telugu": "107. ఓం వికటాయ నమః",
-            "transliteration": "107. Om Vikataya Namah"
+            "telugu": "107. ఓం శ్రీ విఘ్నేశ్వరాయ నమః",
+            "transliteration": "107. Om Shri Vighneshvaraya Namah"
           },
           {
             "id": "gp-ash-108",
-            "telugu": "108. ఓం స్కందపూర్వజాయ నమః",
-            "transliteration": "108. Om Skandapurvajaya Namah"
+            "telugu": "108. ఓం శ్రీ హరిద్రాగణపతయే నమః",
+            "transliteration": "108. Om Shri Haridraganapataye Namah"
           }
         ]
       },
