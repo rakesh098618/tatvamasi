@@ -1599,8 +1599,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             id: "ang-8",
-            telugu: "8. ఓం శరణాగతశాస్త్రే నమః\n- మేఢ్రం పూజయామి",
-            transliteration: "8. Om Sharanagatashastre Namah - Medhram Poojayami",
+            telugu: "8. ఓం శబరీగిరీశాయ నమః\n- మేఢ్రం పూజయామి",
+            transliteration: "8. Om Sabarigireeshaya Namah - Medhram Poojayami",
             meaning: "మేఢ్రము పూజించుట"
           },
           {
