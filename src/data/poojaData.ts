@@ -873,7 +873,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
         ]
       },
       {
-        title: 'శ్రీ సుబ్రహ్మణ్య అష్టోత్తర శత నామావళి (108)',
+                title: 'శ్రీ సుబ్రహ్మణ్య అష్టోత్తర శత నామావళి (108)',
         description: 'ఓం శ్రీ సుబ్రహ్మణ్యాయ నమః - ప్రతి నామానికి పుష్పము సమర్పించవలెను',
         mantras: [
           {
@@ -918,8 +918,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-9",
-            "telugu": "9. ఓం శిఖివాహాయ నమః",
-            "transliteration": "9. Om Shikhivahaya Namah"
+            "telugu": "9. ఓం శిఖివాహనాయ నమః",
+            "transliteration": "9. Om Shikhivahanaya Namah"
           },
           {
             "id": "sp-ash-10",
@@ -1013,8 +1013,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-28",
-            "telugu": "28. ఓం సేనానియే నమః",
-            "transliteration": "28. Om Senaniye Namah"
+            "telugu": "28. ఓం సేనానినే నమః",
+            "transliteration": "28. Om Senanine Namah"
           },
           {
             "id": "sp-ash-29",
@@ -1038,8 +1038,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-33",
-            "telugu": "33. ఓం గణ స్వామినే నమః",
-            "transliteration": "33. Om Gana Swamine Namah"
+            "telugu": "33. ఓం గుణ స్వామినే నమః",
+            "transliteration": "33. Om Guna Swamine Namah"
           },
           {
             "id": "sp-ash-34",
@@ -1053,8 +1053,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-36",
-            "telugu": "36. ఓం అనంత శక్తయే నమః",
-            "transliteration": "36. Om Ananta Shaktaye Namah"
+            "telugu": "36. ఓం అనంతశక్తయే నమః",
+            "transliteration": "36. Om Anantashaktaye Namah"
           },
           {
             "id": "sp-ash-37",
@@ -1063,7 +1063,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-38",
-            "telugu": "38. ఓం పార్వతిప్రియనందనాయ నమః",
+            "telugu": "38. ఓం పార్వతీప్రియనందనాయ నమః",
             "transliteration": "38. Om Parvatipriyanandanaya Namah"
           },
           {
@@ -1079,7 +1079,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             "id": "sp-ash-41",
             "telugu": "41. ఓం ఆహూతాయ నమః",
-            "transliteration": "41. Om Ahutaya Namah"
+            "transliteration": "41. Om Ahootaya Namah"
           },
           {
             "id": "sp-ash-42",
@@ -1143,8 +1143,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-54",
-            "telugu": "54. ఓం అహఃపతయే నమః",
-            "transliteration": "54. Om Ahahpataye Namah"
+            "telugu": "54. ఓం అహస్పతయే నమః",
+            "transliteration": "54. Om Ahaspataye Namah"
           },
           {
             "id": "sp-ash-55",
@@ -1153,8 +1153,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-56",
-            "telugu": "56. ఓం శమిగర్భాయ నమః",
-            "transliteration": "56. Om Shamigarbhaya Namah"
+            "telugu": "56. ఓం శమీగర్భాయ నమః",
+            "transliteration": "56. Om Shameegarbhaya Namah"
           },
           {
             "id": "sp-ash-57",
@@ -1178,8 +1178,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-61",
-            "telugu": "61. ఓం వటవేష భృతే నమః",
-            "transliteration": "61. Om Vatavesha Bhrite Namah"
+            "telugu": "61. ఓం వటువేషభృతే నమః",
+            "transliteration": "61. Om Vatuveshabhrite Namah"
           },
           {
             "id": "sp-ash-62",
@@ -1268,13 +1268,13 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-79",
-            "telugu": "79. ఓం పుళిందకన్యాభర్త్రాయ నమః",
-            "transliteration": "79. Om Pulindakanyabhartraya Namah"
+            "telugu": "79. ఓం పుళిందకన్యాభర్త్రే నమః",
+            "transliteration": "79. Om Pulindakanyabhartre Namah"
           },
           {
             "id": "sp-ash-80",
-            "telugu": "80. ఓం మహాసారస్వతావృతాయ నమః",
-            "transliteration": "80. Om Mahasarasvatavritaya Namah"
+            "telugu": "80. ఓం మహాసారస్వతవ్రతాయ నమః",
+            "transliteration": "80. Om Mahasarasvatavrataya Namah"
           },
           {
             "id": "sp-ash-81",
@@ -1323,7 +1323,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
           {
             "id": "sp-ash-90",
-            "telugu": "90. ఓం వృషాకపయే నమః",
+            "telugu": "90. ఓం వృషకపయే నమః",
             "transliteration": "90. Om Vrishakapaye Namah"
           },
           {
@@ -1339,7 +1339,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             "id": "sp-ash-93",
             "telugu": "93. ఓం అనీశ్వరాయ నమః",
-            "transliteration": "93. Om Anishvaraya Namah"
+            "transliteration": "93. Om Aneeshvaraya Namah"
           },
           {
             "id": "sp-ash-94",
@@ -1364,7 +1364,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             "id": "sp-ash-98",
             "telugu": "98. ఓం వీరఘ్నాయ నమః",
-            "transliteration": "98. Om Viraghnaya Namah"
+            "transliteration": "98. Om Veeraghnaya Namah"
           },
           {
             "id": "sp-ash-99",
@@ -1384,11 +1384,11 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             "id": "sp-ash-102",
             "telugu": "102. ఓం ప్రీతాయ నమః",
-            "transliteration": "102. Om Pritaya Namah"
+            "transliteration": "102. Om Preetaya Namah"
           },
           {
             "id": "sp-ash-103",
-            "telugu": "103. ఓం బ్రాహ్మణ్యాయ నమః",
+            "telugu": "103. ఓం బ్రహ్మణ్యాయ నమః",
             "transliteration": "103. Om Brahmanyaya Namah"
           },
           {
@@ -1423,7 +1423,8 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
         mantras: [
           {
             "id": "sp-ash-offering",
-            "telugu": "ఓం సుబ్రహ్మణ్య స్వామి పాదారవిందాయోః\nఅష్టోత్తర శతనామావళి నానావిధ పరిమళ పుష్ప సమర్పయామి"
+            "telugu": "ఓం సుబ్రహ్మణ్య స్వామి పాదారవిందయోః\nఅష్టోత్తర శతనామావళి నానావిధ పరిమళ పుష్ప సమర్పయామి",
+            "transliteration": "Om Subrahmanya Swamy Padaravindayoh Ashtottara Shatanāmāvali Nanavidha Parimala Pushpa Samarpayami"
           }
         ]
       }
