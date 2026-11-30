@@ -1545,112 +1545,191 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
     id: 'anga-pooja',
     titleTelugu: 'అయ్యప్ప అంగ పూజ',
     titleEnglish: 'Ayyappa Anga Pooja',
-    subtitle: 'స్వామి దివ్య 18 అంగముల పవిత్ర పుష్పార్చన',
+    subtitle: 'స్వామి దివ్య 29 అంగముల పవిత్ర పుష్పార్చన',
     icon: 'Sparkles',
     durationMinutes: 8,
     featured: false,
     category: 'ayyappa',
     sections: [
       {
-        title: 'శ్రీ ధర్మశాస్తా అంగ పూజ',
+        title: 'శ్రీ ధర్మశాస్తా అంగ పూజ (29)',
         description: 'పాదాల నుండి శిరస్సు వరకు పుష్పములతో అయ్యప్ప స్వామి దివ్య శరీరమును పూజించుట',
         mantras: [
           {
-                    "id": "ang-1",
-                    "telugu": "ఓం స్వామినే నమః - పాదౌ పూజయామి (పాదములు)",
-                    "transliteration": "Om Swamine Namah - Padau Poojayami"
+            id: "ang-1",
+            telugu: "1. ఓం ధర్మశాస్త్రే నమః\n- పాదౌ పూజయామి",
+            transliteration: "1. Om Dharmashastre Namah - Padau Poojayami",
+            meaning: "పాదములు పూజించుట"
           },
           {
-                    "id": "ang-2",
-                    "telugu": "ఓం మహాశాస్త్రే నమః - గుల్ఫౌ పూజయామి (మడమలు)",
-                    "transliteration": "Om Mahashastre Namah - Gulphau Poojayami"
+            id: "ang-2",
+            telugu: "2. ఓం శిల్పిశాస్త్రే నమః\n- గుల్ఫౌ పూజయామి",
+            transliteration: "2. Om Shilpishastre Namah - Gulphau Poojayami",
+            meaning: "మడమలు పూజించుట"
           },
           {
-                    "id": "ang-3",
-                    "telugu": "ఓం వీరమణికంఠాయ నమః - జానునీ పూజయామి (మోకాళ్ళు)",
-                    "transliteration": "Om Veeramanikantaya Namah - Januni Poojayami"
+            id: "ang-3",
+            telugu: "3. ఓం వీరశాస్త్రే నమః\n- జంఘే పూజయామి",
+            transliteration: "3. Om Veerashastre Namah - Janghe Poojayami",
+            meaning: "పిక్కలు పూజించుట"
           },
           {
-                    "id": "ang-4",
-                    "telugu": "ఓం మోహినీపుత్రాయ నమః - ఊరూ పూజయామి (తొడలు)",
-                    "transliteration": "Om Mohiniputraya Namah - Ooroo Poojayami"
+            id: "ang-4",
+            telugu: "4. ఓం యోగశాస్త్రే నమః\n- జానునీ పూజయామి",
+            transliteration: "4. Om Yogashastre Namah - Januni Poojayami",
+            meaning: "మోకాళ్ళు పూజించుట"
           },
           {
-                    "id": "ang-5",
-                    "telugu": "ఓం ధర్మశాస్త్రే నమః - కటిం పూజయామి (నడుము)",
-                    "transliteration": "Om Dharmashastre Namah - Katim Poojayami"
+            id: "ang-5",
+            telugu: "5. ఓం మహాశాస్త్రే నమః\n- ఊరూ పూజయామి",
+            transliteration: "5. Om Mahashastre Namah - Ooroo Poojayami",
+            meaning: "తొడలు పూజించుట"
           },
           {
-                    "id": "ang-6",
-                    "telugu": "ఓం పంబాతీరవాసాయ నమః - నాభిం పూజయామి (నాభి)",
-                    "transliteration": "Om Pambateeravasaya Namah - Nabhim Poojayami"
+            id: "ang-6",
+            telugu: "6. ఓం బ్రహ్మశాస్త్రే నమః\n- కటిం పూజయామి",
+            transliteration: "6. Om Brahmashastre Namah - Katim Poojayami",
+            meaning: "నడుము పూజించుట"
           },
           {
-                    "id": "ang-7",
-                    "telugu": "ఓం భూతనాథాయ నమః - ఉదరం పూజయామి (ఉదరము)",
-                    "transliteration": "Om Bhootanathaya Namah - Udaram Poojayami"
+            id: "ang-7",
+            telugu: "7. ఓం కాలశాస్త్రే నమః\n- గుహ్యం పూజయామి",
+            transliteration: "7. Om Kalashastre Namah - Guhyam Poojayami",
+            meaning: "గుహ్యభాగము పూజించుట"
           },
           {
-                    "id": "ang-8",
-                    "telugu": "ఓం హరిహరపుత్రాయ నమః - హృదయం పూజయామి (వక్షఃస్థలము)",
-                    "transliteration": "Om Hariharaputraya Namah - Hridayam Poojayami"
+            id: "ang-8",
+            telugu: "8. ఓం శరణాగతశాస్త్రే నమః\n- మేఢ్రం పూజయామి",
+            transliteration: "8. Om Sharanagatashastre Namah - Medhram Poojayami",
+            meaning: "మేఢ్రము పూజించుట"
           },
           {
-                    "id": "ang-9",
-                    "telugu": "ఓం తులసీమాలాధరాయ నమః - స్తనౌ పూజయామి (వక్షోజములు)",
-                    "transliteration": "Om Tulasimaladharaya Namah - Stanau Poojayami"
+            id: "ang-9",
+            telugu: "9. ఓం సత్యరూపాయ నమః\n- నాభిం పూజయామి",
+            transliteration: "9. Om Satyaswaroopaya Namah - Nabhim Poojayami",
+            meaning: "నాభి పూజించుట"
           },
           {
-                    "id": "ang-10",
-                    "telugu": "ఓం పరమపురుషాయ నమః - కంఠం పూజయామి (కంఠము)",
-                    "transliteration": "Om Paramapurushaya Namah - Kantham Poojayami"
+            id: "ang-10",
+            telugu: "10. ఓం మణికంఠాయ నమః\n- ఉదరం పూజయామి",
+            transliteration: "10. Om Manikanthaya Namah - Udaram Poojayami",
+            meaning: "ఉదరము (పొట్ట) పూజించుట"
           },
           {
-                    "id": "ang-11",
-                    "telugu": "ఓం బాణహస్తాయ నమః - భుజౌ పూజయామి (భుజములు)",
-                    "transliteration": "Om Banahastaya Namah - Bhujau Poojayami"
+            id: "ang-11",
+            telugu: "11. ఓం విష్ణుతనయాయ నమః\n- వక్షస్థలం పూజయామి",
+            transliteration: "11. Om Vishnutanayaya Namah - Vakshasthalam Poojayami",
+            meaning: "వక్షస్థలము పూజించుట"
           },
           {
-                    "id": "ang-12",
-                    "telugu": "ఓం ధనుర్ధరాయ నమః - హస్తౌ పూజయామి (చేతులు)",
-                    "transliteration": "Om Dhanurdharaya Namah - Hastau Poojayami"
+            id: "ang-12",
+            telugu: "12. ఓం శివపుత్రాయ నమః\n- పార్శ్వౌ పూజయామి",
+            transliteration: "12. Om Shivaputraya Namah - Paarshvau Poojayami",
+            meaning: "ఇరుపార్శ్వములు పూజించుట"
           },
           {
-                    "id": "ang-13",
-                    "telugu": "ఓం మధురభాషిణే నమః - ముఖం పూజయామి (ముఖము)",
-                    "transliteration": "Om Madhurabhashine Namah - Mukham Poojayami"
+            id: "ang-13",
+            telugu: "13. ఓం హరిహరపుత్రాయ నమః\n- హృదయం పూజయామి",
+            transliteration: "13. Om Hariharaputraya Namah - Hridayam Poojayami",
+            meaning: "హృదయము పూజించుట"
           },
           {
-                    "id": "ang-14",
-                    "telugu": "ఓం దివ్యతేజసే నమః - నాసికాం పూజయామి (నాసిక/ముక్కు)",
-                    "transliteration": "Om Divyatejase Namah - Nasikam Poojayami"
+            id: "ang-14",
+            telugu: "14. ఓం త్రినేత్రాయ నమః\n- కంఠం పూజయామి",
+            transliteration: "14. Om Trinetraya Namah - Kantham Poojayami",
+            meaning: "కంఠము పూజించుట"
           },
           {
-                    "id": "ang-15",
-                    "telugu": "ఓం సూర్యప్రభాయ నమః - నేత్రే పూజయామి (నేత్రములు)",
-                    "transliteration": "Om Suryaprabhaya Namah - Netre Poojayami"
+            id: "ang-15",
+            telugu: "15. ఓం ఓంకారరూపాయ నమః\n- స్తనౌ పూజయామి",
+            transliteration: "15. Om Omkararoopaya Namah - Stanau Poojayami",
+            meaning: "వక్షోజములు పూజించుట"
           },
           {
-                    "id": "ang-16",
-                    "telugu": "ఓం సర్వజ్ఞాయ నమః - కర్ణౌ పూజయామి (చెవులు)",
-                    "transliteration": "Om Sarvajnyaya Namah - Karnau Poojayami"
+            id: "ang-16",
+            telugu: "16. ఓం వరదహస్తాయ నమః\n- హస్తాన్ పూజయామి",
+            transliteration: "16. Om Varadahastaya Namah - Hastan Poojayami",
+            meaning: "చేతులు పూజించుట"
           },
           {
-                    "id": "ang-17",
-                    "telugu": "ఓం రత్నకిరీటధారిణే నమః - లలాటం పూజయామి (లలాటము/నుదురు)",
-                    "transliteration": "Om Ratnakireetadharine Namah - Lalatam Poojayami"
+            id: "ang-17",
+            telugu: "17. ఓం భీమాయ నమః\n- బాహూన్ పూజయామి",
+            transliteration: "17. Om Bheemaya Namah - Bahoon Poojayami",
+            meaning: "బాహువులు పూజించుట"
           },
           {
-                    "id": "ang-18",
-                    "telugu": "ఓం శబరీగిరీశాయ నమః - శిరః పూజయామి (శిరస్సు)",
-                    "transliteration": "Om Sabarigireeshaya Namah - Shirah Poojayami"
+            id: "ang-18",
+            telugu: "18. ఓం తేజస్వినే నమః\n- ముఖం పూజయామి",
+            transliteration: "18. Om Tejasvine Namah - Mukham Poojayami",
+            meaning: "ముఖము పూజించుట"
           },
           {
-                    "id": "ang-19",
-                    "telugu": "ఓం శ్రీ పూర్ణా పుష్కలా సమేత శ్రీ హరిహరపుత్ర స్వామినే నమః - సర్వాణ్యంగాని పూజయామి",
-                    "transliteration": "Om Shri Poorna Pushkala Sameta Shri Hariharaputra Swamine Namah - Sarvanyangani Poojayami"
+            id: "ang-19",
+            telugu: "19. ఓం అష్టమూర్తయే నమః\n- దంతాన్ పూజయామి",
+            transliteration: "19. Om Ashtamoortaye Namah - Dantan Poojayami",
+            meaning: "దంతములు పూజించుట"
+          },
+          {
+            id: "ang-20",
+            telugu: "20. ఓం శుభవీక్షణాయ నమః\n- నేత్రే పూజయామి",
+            transliteration: "20. Om Shubhaveekshanaya Namah - Netre Poojayami",
+            meaning: "కన్నులు పూజించుట"
+          },
+          {
+            id: "ang-21",
+            telugu: "21. ఓం కోమలాంగాయ నమః\n- కర్ణౌ పూజయామి",
+            transliteration: "21. Om Komalangaya Namah - Karnau Poojayami",
+            meaning: "చెవులు పూజించుట"
+          },
+          {
+            id: "ang-22",
+            telugu: "22. ఓం పాపవినాశాయ నమః\n- లలాటం పూజయామి",
+            transliteration: "22. Om Papavinashaya Namah - Lalatam Poojayami",
+            meaning: "నుదురు పూజించుట"
+          },
+          {
+            id: "ang-23",
+            telugu: "23. ఓం శత్రునాశాయ నమః\n- నాసికం పూజయామి",
+            transliteration: "23. Om Shatrunashaya Namah - Nasikam Poojayami",
+            meaning: "నాసిక (ముక్కు) పూజించుట"
+          },
+          {
+            id: "ang-24",
+            telugu: "24. ఓం పుత్రలాభాయ నమః\n- చుబుకం పూజయామి",
+            transliteration: "24. Om Putralabhaya Namah - Chubukam Poojayami",
+            meaning: "చుబుకము (గడ్డం) పూజించుట"
+          },
+          {
+            id: "ang-25",
+            telugu: "25. ఓం గజాధిపాయ నమః\n- ఓష్టౌ పూజయామి",
+            transliteration: "25. Om Gajadhipaya Namah - Oashtau Poojayami",
+            meaning: "పెదవులు పూజించుట"
+          },
+          {
+            id: "ang-26",
+            telugu: "26. ఓం హరిహరాత్మజాయ నమః\n- గండస్థలం పూజయామి",
+            transliteration: "26. Om Hariharatmajaya Namah - Gandasthalam Poojayami",
+            meaning: "చెంపలు (గండస్థలము) పూజించుట"
+          },
+          {
+            id: "ang-27",
+            telugu: "27. ఓం గణేశపూజ్యాయ నమః\n- కచాన్ పూజయామి",
+            transliteration: "27. Om Ganeshaboojyaya Namah - Kachan Poojayami",
+            meaning: "కచములు (శిరోజములు) పూజించుట"
+          },
+          {
+            id: "ang-28",
+            telugu: "28. ఓం చిద్రూపాయ నమః\n- శిరసాన్ పూజయామి",
+            transliteration: "28. Om Chidroopaya Namah - Shirasan Poojayami",
+            meaning: "శిరస్సు పూజించుట"
+          },
+          {
+            id: "ang-29",
+            telugu: "29. ఓం సర్వేశ్వరాయ నమః\n- సర్వాణ్యంగాని పూజయామి",
+            transliteration: "29. Om Sarveshwaraya Namah - Sarvanyangani Poojayami",
+            meaning: "సమస్త అంగములను పూజించుట"
           }
-]
+        ]
       }
     ]
   },
@@ -2126,451 +2205,570 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
     category: 'ayyappa',
     sections: [
       {
-        title: 'శ్రీ అయ్యప్ప అష్టోత్తర శత నామావళి (108)',
-        description: 'ఓం శ్రీ స్వామినే నమః - ప్రతి నామానికి పుష్పము లేదా అక్షతలు సమర్పించవలెను',
-        // Book-photo transcription, pages 12–19. Spellings at 29, 82, 85,
-        // and 86 are provisional because those words are blurred in the source.
+        title: 'శ్రీ ధర్మశాస్తా ధ్యాన శ్లోకం',
         mantras: [
           {
-            "id": "as-1",
-            "telugu": "1. ఓం మహాశాస్త్రే నమః"
-          },
-          {
-            "id": "as-2",
-            "telugu": "2. ఓం శిల్పశాస్త్రే నమః"
-          },
-          {
-            "id": "as-3",
-            "telugu": "3. ఓం లోకశాస్త్రే నమః"
-          },
-          {
-            "id": "as-4",
-            "telugu": "4. ఓం మహాబలాయ నమః"
-          },
-          {
-            "id": "as-5",
-            "telugu": "5. ఓం ధర్మశాస్త్రే నమః"
-          },
-          {
-            "id": "as-6",
-            "telugu": "6. ఓం వీరశాస్త్రే నమః"
-          },
-          {
-            "id": "as-7",
-            "telugu": "7. ఓం కాలశాస్త్రే నమః"
-          },
-          {
-            "id": "as-8",
-            "telugu": "8. ఓం మహౌజసే నమః"
-          },
-          {
-            "id": "as-9",
-            "telugu": "9. ఓం గజాధిపాయ నమః"
-          },
-          {
-            "id": "as-10",
-            "telugu": "10. ఓం అంగపతయే నమః"
-          },
-          {
-            "id": "as-11",
-            "telugu": "11. ఓం వ్యాఘ్రపతయే నమః"
-          },
-          {
-            "id": "as-12",
-            "telugu": "12. ఓం మహాద్యుతయే నమః"
-          },
-          {
-            "id": "as-13",
-            "telugu": "13. ఓం గణాధ్యక్షాయ నమః"
-          },
-          {
-            "id": "as-14",
-            "telugu": "14. ఓం మహాగుణగణాయ నమః"
-          },
-          {
-            "id": "as-15",
-            "telugu": "15. ఓం అగ్రగణ్యాయ నమః"
-          },
-          {
-            "id": "as-16",
-            "telugu": "16. ఓం ఋగ్వేదరూపాయ నమః"
-          },
-          {
-            "id": "as-17",
-            "telugu": "17. ఓం నక్షత్రాయ నమః"
-          },
-          {
-            "id": "as-18",
-            "telugu": "18. ఓం చంద్రరూపాయ నమః"
-          },
-          {
-            "id": "as-19",
-            "telugu": "19. ఓం వలాహకాయ నమః"
-          },
-          {
-            "id": "as-20",
-            "telugu": "20. ఓం దూర్వాయ నమః"
-          },
-          {
-            "id": "as-21",
-            "telugu": "21. ఓం శ్యామాయ నమః"
-          },
-          {
-            "id": "as-22",
-            "telugu": "22. ఓం మహారూపాయ నమః"
-          },
-          {
-            "id": "as-23",
-            "telugu": "23. ఓం క్రూరదృష్టయే నమః"
-          },
-          {
-            "id": "as-24",
-            "telugu": "24. ఓం అనామయాయ నమః"
-          },
-          {
-            "id": "as-25",
-            "telugu": "25. ఓం త్రినేత్రాయ నమః"
-          },
-          {
-            "id": "as-26",
-            "telugu": "26. ఓం ఉత్పలాకారాయ నమః"
-          },
-          {
-            "id": "as-27",
-            "telugu": "27. ఓం కాలాంతకాయ నమః"
-          },
-          {
-            "id": "as-28",
-            "telugu": "28. ఓం నరాధిపాయ నమః"
-          },
-          {
-            "id": "as-29",
-            "telugu": "29. ఓం దక్షమఖాంతకాయ నమః"
-          },
-          {
-            "id": "as-30",
-            "telugu": "30. ఓం కల్హారకుసుమప్రియాయ నమః"
-          },
-          {
-            "id": "as-31",
-            "telugu": "31. ఓం మదనాయ నమః"
-          },
-          {
-            "id": "as-32",
-            "telugu": "32. ఓం మాధవసుతాయ నమః"
-          },
-          {
-            "id": "as-33",
-            "telugu": "33. ఓం మందారకుసుమప్రియాయ నమః"
-          },
-          {
-            "id": "as-34",
-            "telugu": "34. ఓం మదాలసాయ నమః"
-          },
-          {
-            "id": "as-35",
-            "telugu": "35. ఓం వీరశాస్త్రే నమః"
-          },
-          {
-            "id": "as-36",
-            "telugu": "36. ఓం మహాసర్పవిభూషణాయ నమః"
-          },
-          {
-            "id": "as-37",
-            "telugu": "37. ఓం మహాసురాయ నమః"
-          },
-          {
-            "id": "as-38",
-            "telugu": "38. ఓం మహాధీరాయ నమః"
-          },
-          {
-            "id": "as-39",
-            "telugu": "39. ఓం మహాపాపవినాశకాయ నమః"
-          },
-          {
-            "id": "as-40",
-            "telugu": "40. ఓం అసిహస్తాయ నమః"
-          },
-          {
-            "id": "as-41",
-            "telugu": "41. ఓం శరధరాయ నమః"
-          },
-          {
-            "id": "as-42",
-            "telugu": "42. ఓం హాలాహలధరసుతాయ నమః"
-          },
-          {
-            "id": "as-43",
-            "telugu": "43. ఓం అగ్నినయనాయ నమః"
-          },
-          {
-            "id": "as-44",
-            "telugu": "44. ఓం అర్జునపతయే నమః"
-          },
-          {
-            "id": "as-45",
-            "telugu": "45. ఓం అనంగమదనాతురాయ నమః"
-          },
-          {
-            "id": "as-46",
-            "telugu": "46. ఓం దుష్టగ్రహాధిపాయ నమః"
-          },
-          {
-            "id": "as-47",
-            "telugu": "47. ఓం శాస్త్రే నమః"
-          },
-          {
-            "id": "as-48",
-            "telugu": "48. ఓం శిష్టరక్షణదీక్షితాయ నమః"
-          },
-          {
-            "id": "as-49",
-            "telugu": "49. ఓం రాజరాజార్చితాయ నమః"
-          },
-          {
-            "id": "as-50",
-            "telugu": "50. ఓం రాజశేఖరాయ నమః"
-          },
-          {
-            "id": "as-51",
-            "telugu": "51. ఓం రాజసత్తమాయ నమః"
-          },
-          {
-            "id": "as-52",
-            "telugu": "52. ఓం మంజులకేశాయ నమః"
-          },
-          {
-            "id": "as-53",
-            "telugu": "53. ఓం వరరుచయే నమః"
-          },
-          {
-            "id": "as-54",
-            "telugu": "54. ఓం వరదాయ నమః"
-          },
-          {
-            "id": "as-55",
-            "telugu": "55. ఓం వాయువాహనాయ నమః"
-          },
-          {
-            "id": "as-56",
-            "telugu": "56. ఓం వజ్రాంగాయ నమః"
-          },
-          {
-            "id": "as-57",
-            "telugu": "57. ఓం విష్ణుపుత్రాయ నమః"
-          },
-          {
-            "id": "as-58",
-            "telugu": "58. ఓం ఖడ్గపాణయే నమః"
-          },
-          {
-            "id": "as-59",
-            "telugu": "59. ఓం బలోద్ధతాయ నమః"
-          },
-          {
-            "id": "as-60",
-            "telugu": "60. ఓం త్రిలోకజ్ఞానాయ నమః"
-          },
-          {
-            "id": "as-61",
-            "telugu": "61. ఓం అతిబలాయ నమః"
-          },
-          {
-            "id": "as-62",
-            "telugu": "62. ఓం కస్తూరితిలకాంచితాయ నమః"
-          },
-          {
-            "id": "as-63",
-            "telugu": "63. ఓం పుష్కరాయ నమః"
-          },
-          {
-            "id": "as-64",
-            "telugu": "64. ఓం పూర్ణధవళాయ నమః"
-          },
-          {
-            "id": "as-65",
-            "telugu": "65. ఓం పూర్ణేశాయ నమః"
-          },
-          {
-            "id": "as-66",
-            "telugu": "66. ఓం కృపాలయాయ నమః"
-          },
-          {
-            "id": "as-67",
-            "telugu": "67. ఓం మదనాధిపాయ నమః"
-          },
-          {
-            "id": "as-68",
-            "telugu": "68. ఓం పాశహస్తాయ నమః"
-          },
-          {
-            "id": "as-69",
-            "telugu": "69. ఓం భయాపహాయ నమః"
-          },
-          {
-            "id": "as-70",
-            "telugu": "70. ఓం భీకరరూపాయ నమః"
-          },
-          {
-            "id": "as-71",
-            "telugu": "71. ఓం పాపఘ్నాయ నమః"
-          },
-          {
-            "id": "as-72",
-            "telugu": "72. ఓం పాషండరుధిరాశనాయ నమః"
-          },
-          {
-            "id": "as-73",
-            "telugu": "73. ఓం పంచపాండవసంరక్షకాయ నమః"
-          },
-          {
-            "id": "as-74",
-            "telugu": "74. ఓం పరపాపవినాశకాయ నమః"
-          },
-          {
-            "id": "as-75",
-            "telugu": "75. ఓం పంచవక్త్రకుమారాయ నమః"
-          },
-          {
-            "id": "as-76",
-            "telugu": "76. ఓం పంచాక్షరపరాయణాయ నమః"
-          },
-          {
-            "id": "as-77",
-            "telugu": "77. ఓం పండితాయ నమః"
-          },
-          {
-            "id": "as-78",
-            "telugu": "78. ఓం శ్రీధరసుతాయ నమః"
-          },
-          {
-            "id": "as-79",
-            "telugu": "79. ఓం న్యాయాయ నమః"
-          },
-          {
-            "id": "as-80",
-            "telugu": "80. ఓం కపర్దినే నమః"
-          },
-          {
-            "id": "as-81",
-            "telugu": "81. ఓం కవీనామధిపాయ నమః"
-          },
-          {
-            "id": "as-82",
-            "telugu": "82. ఓం కాండయజుషే నమః"
-          },
-          {
-            "id": "as-83",
-            "telugu": "83. ఓం తర్పణప్రియాయ నమః"
-          },
-          {
-            "id": "as-84",
-            "telugu": "84. ఓం శ్యామరూపాయ నమః"
-          },
-          {
-            "id": "as-85",
-            "telugu": "85. ఓం నవ్యధన్యాయ నమః"
-          },
-          {
-            "id": "as-86",
-            "telugu": "86. ఓం సత్త్వతాపవినాశకాయ నమః"
-          },
-          {
-            "id": "as-87",
-            "telugu": "87. ఓం వ్యాఘ్రచర్మధరాయ నమః"
-          },
-          {
-            "id": "as-88",
-            "telugu": "88. ఓం శూలినే నమః"
-          },
-          {
-            "id": "as-89",
-            "telugu": "89. ఓం కృపాళవే నమః"
-          },
-          {
-            "id": "as-90",
-            "telugu": "90. ఓం వేణువదనాయ నమః"
-          },
-          {
-            "id": "as-91",
-            "telugu": "91. ఓం కంబుకంఠాయ నమః"
-          },
-          {
-            "id": "as-92",
-            "telugu": "92. ఓం కళరవాయ నమః"
-          },
-          {
-            "id": "as-93",
-            "telugu": "93. ఓం కిరీటాదివిభూషితాయ నమః"
-          },
-          {
-            "id": "as-94",
-            "telugu": "94. ఓం ధూర్జటినే నమః"
-          },
-          {
-            "id": "as-95",
-            "telugu": "95. ఓం వీరనిలయాయ నమః"
-          },
-          {
-            "id": "as-96",
-            "telugu": "96. ఓం వీరాయ నమః"
-          },
-          {
-            "id": "as-97",
-            "telugu": "97. ఓం వీరేంద్రవందితాయ నమః"
-          },
-          {
-            "id": "as-98",
-            "telugu": "98. ఓం విశ్వరూపాయ నమః"
-          },
-          {
-            "id": "as-99",
-            "telugu": "99. ఓం వీరపతయే నమః"
-          },
-          {
-            "id": "as-100",
-            "telugu": "100. ఓం వివిధార్థఫలప్రదాయ నమః"
-          },
-          {
-            "id": "as-101",
-            "telugu": "101. ఓం మహారూపాయ నమః"
-          },
-          {
-            "id": "as-102",
-            "telugu": "102. ఓం చతుర్బాహవే నమః"
-          },
-          {
-            "id": "as-103",
-            "telugu": "103. ఓం పరపాశవిమోచకాయ నమః"
-          },
-          {
-            "id": "as-104",
-            "telugu": "104. ఓం నాగకుండలధరాయ నమః"
-          },
-          {
-            "id": "as-105",
-            "telugu": "105. ఓం కిరీటాయ నమః"
-          },
-          {
-            "id": "as-106",
-            "telugu": "106. ఓం జటాధరాయ నమః"
-          },
-          {
-            "id": "as-107",
-            "telugu": "107. ఓం నాగాలంకారసంయుక్తాయ నమః"
-          },
-          {
-            "id": "as-108",
-            "telugu": "108. ఓం నానారత్నవిభూషితదేహాయ నమః"
+            id: 'as-dhyan',
+            telugu: "ఓం రేవంద ఋషిః | గాయత్రీ చ్ఛందః శాస్తాదేవతా |\nఓం రత్నాభం సుప్రసన్నం శశిధర మకుటం రత్న భూషాభిరామం |\nశూలకేలం కపాలం సరముసల ధనువర్ బాహు సంగేభ దానం\nమత్తేభారూఢ మాద్యం హరిహర తనయం కోమలాంగం దయాఢ్యం\nవిశ్వేశం భక్త వంద్యం నతజన వరదం గ్రామపాలం నమామి ||",
+            transliteration: "Om Revanda Rishih | Gayatree Chhandah Shastadevata |\nOm Ratnabham Suprasannam Shashidhara Makutam Ratna Bhooshabhiramam |\nShoolakelam Kapalam Saramusala Dhanuvar Bahu Sangebha Danam\nMattebharoodha Maadyam Harihara Tanayam Komalangam Dayadhyam\nVishvesham Bhakta Vandyam Natajana Varadam Gramapalam Namami ||",
+            meaning: "రత్న కాంతితో ప్రకాశించువాడు, చంద్రుని కిరీటముగా కలవాడు, రత్నభూషణాలంకృతుడు, శూల-కపాల-ధనుర్భాణాలు ధరించినవాడు, మత్తగజమును అధిరోహించినవాడు, హరిహరపుత్రుడైన శ్రీ అయ్యప్ప స్వామికి నమస్కారములు."
           }
         ]
       },
       {
-        title: 'అయ్యప్ప స్వామి వందనం',
+        title: 'శ్రీ అయ్యప్ప అష్టోత్తర శత నామావళి (108)',
+        description: 'ఓం శ్రీ స్వామినే నమః - ప్రతి నామానికి పుష్పము లేదా అక్షతలు సమర్పించవలెను',
         mantras: [
           {
-            "id": "as-closing",
-            "telugu": "ఓం శ్రీ పూర్ణ పుష్కలాంబ సమేత\nశ్రీ హరిహరపుత్ర అయ్యప్ప స్వామినే నమః"
+            id: 'as-1',
+            telugu: "1. ఓం మహాశాస్త్రే నమః",
+            transliteration: "1. Om Mahashastre Namah"
+          },
+          {
+            id: 'as-2',
+            telugu: "2. ఓం శిల్పిశాస్త్రే నమః",
+            transliteration: "2. Om Shilpishastre Namah"
+          },
+          {
+            id: 'as-3',
+            telugu: "3. ఓం లోకశాస్త్రే నమః",
+            transliteration: "3. Om Lokashastre Namah"
+          },
+          {
+            id: 'as-4',
+            telugu: "4. ఓం మహాబలాయ నమః",
+            transliteration: "4. Om Mahabalaya Namah"
+          },
+          {
+            id: 'as-5',
+            telugu: "5. ఓం ధర్మశాస్త్రే నమః",
+            transliteration: "5. Om Dharmashastre Namah"
+          },
+          {
+            id: 'as-6',
+            telugu: "6. ఓం వీరశాస్త్రే నమః",
+            transliteration: "6. Om Veerashastre Namah"
+          },
+          {
+            id: 'as-7',
+            telugu: "7. ఓం కాలశాస్త్రే నమః",
+            transliteration: "7. Om Kalashastre Namah"
+          },
+          {
+            id: 'as-8',
+            telugu: "8. ఓం మహౌజసే నమః",
+            transliteration: "8. Om Mahaujase Namah"
+          },
+          {
+            id: 'as-9',
+            telugu: "9. ఓం గజాధిపాయ నమః",
+            transliteration: "9. Om Gajadhipaya Namah"
+          },
+          {
+            id: 'as-10',
+            telugu: "10. ఓం అంగపతయే నమః",
+            transliteration: "10. Om Angapataye Namah"
+          },
+          {
+            id: 'as-11',
+            telugu: "11. ఓం వ్యాఘ్రపతయే నమః",
+            transliteration: "11. Om Vyaghrapataye Namah"
+          },
+          {
+            id: 'as-12',
+            telugu: "12. ఓం మహాద్యుతయే నమః",
+            transliteration: "12. Om Mahadyutaye Namah"
+          },
+          {
+            id: 'as-13',
+            telugu: "13. ఓం గణాధ్యక్షాయ నమః",
+            transliteration: "13. Om Ganadhyakshaya Namah"
+          },
+          {
+            id: 'as-14',
+            telugu: "14. ఓం మహాగణగుణాయ నమః",
+            transliteration: "14. Om Mahaganagunaya Namah"
+          },
+          {
+            id: 'as-15',
+            telugu: "15. ఓం అగ్రగణ్యాయ నమః",
+            transliteration: "15. Om Agraganyaya Namah"
+          },
+          {
+            id: 'as-16',
+            telugu: "16. ఓం ఋగ్వేదరూపాయ నమః",
+            transliteration: "16. Om Rigvedaroopaya Namah"
+          },
+          {
+            id: 'as-17',
+            telugu: "17. ఓం నక్షత్రాయ నమః",
+            transliteration: "17. Om Nakshatraya Namah"
+          },
+          {
+            id: 'as-18',
+            telugu: "18. ఓం చంద్రరూపాయ నమః",
+            transliteration: "18. Om Chandraroopaya Namah"
+          },
+          {
+            id: 'as-19',
+            telugu: "19. ఓం వలపాకాయ నమః",
+            transliteration: "19. Om Valapakaya Namah"
+          },
+          {
+            id: 'as-20',
+            telugu: "20. ఓం దుర్వాయ నమః",
+            transliteration: "20. Om Durvaya Namah"
+          },
+          {
+            id: 'as-21',
+            telugu: "21. ఓం శ్యామాయ నమః",
+            transliteration: "21. Om Shyamaya Namah"
+          },
+          {
+            id: 'as-22',
+            telugu: "22. ఓం మహారూపాయ నమః",
+            transliteration: "22. Om Maharoopaya Namah"
+          },
+          {
+            id: 'as-23',
+            telugu: "23. ఓం క్రూరదృష్టయే నమః",
+            transliteration: "23. Om Kroradrishtaye Namah"
+          },
+          {
+            id: 'as-24',
+            telugu: "24. ఓం అనామయాయ నమః",
+            transliteration: "24. Om Anamayaya Namah"
+          },
+          {
+            id: 'as-25',
+            telugu: "25. ఓం త్రినేత్రాయ నమః",
+            transliteration: "25. Om Trinetraya Namah"
+          },
+          {
+            id: 'as-26',
+            telugu: "26. ఓం ఉత్పలాకారాయ నమః",
+            transliteration: "26. Om Utpalakaraya Namah"
+          },
+          {
+            id: 'as-27',
+            telugu: "27. ఓం కాలాంతకాయ నమః",
+            transliteration: "27. Om Kalantakaya Namah"
+          },
+          {
+            id: 'as-28',
+            telugu: "28. ఓం వరాధిపాయ నమః",
+            transliteration: "28. Om Varadhipaya Namah"
+          },
+          {
+            id: 'as-29',
+            telugu: "29. ఓం దక్షమూషకాయ నమః",
+            transliteration: "29. Om Dakshamooshakaya Namah"
+          },
+          {
+            id: 'as-30',
+            telugu: "30. ఓం కల్హారకుసుమప్రియాయ నమః",
+            transliteration: "30. Om Kalharakusumapriyaya Namah"
+          },
+          {
+            id: 'as-31',
+            telugu: "31. ఓం మదనాయ నమః",
+            transliteration: "31. Om Madanaya Namah"
+          },
+          {
+            id: 'as-32',
+            telugu: "32. ఓం మాధవసుతాయ నమః",
+            transliteration: "32. Om Madhavasutaya Namah"
+          },
+          {
+            id: 'as-33',
+            telugu: "33. ఓం మందారకుసుమప్రియాయ నమః",
+            transliteration: "33. Om Mandarakusumapriyaya Namah"
+          },
+          {
+            id: 'as-34',
+            telugu: "34. ఓం మదాలసాయ నమః",
+            transliteration: "34. Om Madalasaya Namah"
+          },
+          {
+            id: 'as-35',
+            telugu: "35. ఓం వీరశాస్త్రే నమః",
+            transliteration: "35. Om Veerashastre Namah"
+          },
+          {
+            id: 'as-36',
+            telugu: "36. ఓం మహాసర్వవిభూషణాయ నమః",
+            transliteration: "36. Om Mahasarvavibhooshanaya Namah"
+          },
+          {
+            id: 'as-37',
+            telugu: "37. ఓం మహాసురాయ నమః",
+            transliteration: "37. Om Mahasuraya Namah"
+          },
+          {
+            id: 'as-38',
+            telugu: "38. ఓం మహాధీరాయ నమః",
+            transliteration: "38. Om Mahadheeraya Namah"
+          },
+          {
+            id: 'as-39',
+            telugu: "39. ఓం మహాపాపవినాశకాయ నమః",
+            transliteration: "39. Om Mahapapavinashakaya Namah"
+          },
+          {
+            id: 'as-40',
+            telugu: "40. ఓం అసిహస్తాయ నమః",
+            transliteration: "40. Om Asihastaya Namah"
+          },
+          {
+            id: 'as-41',
+            telugu: "41. ఓం శరధరాయ నమః",
+            transliteration: "41. Om Sharadharaya Namah"
+          },
+          {
+            id: 'as-42',
+            telugu: "42. ఓం హాలాహలధరసుతాయ నమః",
+            transliteration: "42. Om Halahaladharasutaya Namah"
+          },
+          {
+            id: 'as-43',
+            telugu: "43. ఓం అగ్నినయనాయ నమః",
+            transliteration: "43. Om Agninayanaya Namah"
+          },
+          {
+            id: 'as-44',
+            telugu: "44. ఓం అర్జునపతయే నమః",
+            transliteration: "44. Om Arjunapataye Namah"
+          },
+          {
+            id: 'as-45',
+            telugu: "45. ఓం అనంగమధునాతురాయ నమః",
+            transliteration: "45. Om Anangamadhunaturaya Namah"
+          },
+          {
+            id: 'as-46',
+            telugu: "46. ఓం దుష్టగ్రహాధిపాయ నమః",
+            transliteration: "46. Om Dushtagrahadhipaya Namah"
+          },
+          {
+            id: 'as-47',
+            telugu: "47. ఓం శాస్త్రే నమః",
+            transliteration: "47. Om Shastre Namah"
+          },
+          {
+            id: 'as-48',
+            telugu: "48. ఓం శిష్టరక్షణదీక్షితాయ నమః",
+            transliteration: "48. Om Shishtarakshanadeekshitaya Namah"
+          },
+          {
+            id: 'as-49',
+            telugu: "49. ఓం రాజరాజార్చితాయ నమః",
+            transliteration: "49. Om Rajarajarchitaya Namah"
+          },
+          {
+            id: 'as-50',
+            telugu: "50. ఓం రాజశేఖరాయ నమః",
+            transliteration: "50. Om Rajashekharaya Namah"
+          },
+          {
+            id: 'as-51',
+            telugu: "51. ఓం రాజసోత్తమాయ నమః",
+            transliteration: "51. Om Rajasottamaya Namah"
+          },
+          {
+            id: 'as-52',
+            telugu: "52. ఓం మంజులేశాయ నమః",
+            transliteration: "52. Om Manjuleshaya Namah"
+          },
+          {
+            id: 'as-53',
+            telugu: "53. ఓం వరరుచయే నమః",
+            transliteration: "53. Om Vararuchaye Namah"
+          },
+          {
+            id: 'as-54',
+            telugu: "54. ఓం వరదాయ నమః",
+            transliteration: "54. Om Varadaya Namah"
+          },
+          {
+            id: 'as-55',
+            telugu: "55. ఓం వాయువాహనాయ నమః",
+            transliteration: "55. Om Vayuvahanaya Namah"
+          },
+          {
+            id: 'as-56',
+            telugu: "56. ఓం వజ్రాంగాయ నమః",
+            transliteration: "56. Om Vajrangaya Namah"
+          },
+          {
+            id: 'as-57',
+            telugu: "57. ఓం విష్ణుపుత్రాయ నమః",
+            transliteration: "57. Om Vishnuputraya Namah"
+          },
+          {
+            id: 'as-58',
+            telugu: "58. ఓం ఖడ్గపాణయే నమః",
+            transliteration: "58. Om Khadgapanaye Namah"
+          },
+          {
+            id: 'as-59',
+            telugu: "59. ఓం బలోద్యతాయ నమః",
+            transliteration: "59. Om Balodyataya Namah"
+          },
+          {
+            id: 'as-60',
+            telugu: "60. ఓం త్రిలోకజ్ఞానాయ నమః",
+            transliteration: "60. Om Trilokajnanaya Namah"
+          },
+          {
+            id: 'as-61',
+            telugu: "61. ఓం అతిబలాయ నమః",
+            transliteration: "61. Om Atibalaya Namah"
+          },
+          {
+            id: 'as-62',
+            telugu: "62. ఓం కస్తూరితిలకాంచితాయ నమః",
+            transliteration: "62. Om Kastooritilakanchitaya Namah"
+          },
+          {
+            id: 'as-63',
+            telugu: "63. ఓం పుష్కరాయ నమః",
+            transliteration: "63. Om Pushkaraya Namah"
+          },
+          {
+            id: 'as-64',
+            telugu: "64. ఓం పూర్ణధవళాయ నమః",
+            transliteration: "64. Om Poornadhavalaya Namah"
+          },
+          {
+            id: 'as-65',
+            telugu: "65. ఓం పూర్ణలేశాయ నమః",
+            transliteration: "65. Om Poornaleshaya Namah"
+          },
+          {
+            id: 'as-66',
+            telugu: "66. ఓం కృపాలయాయ నమః",
+            transliteration: "66. Om Kripalayaya Namah"
+          },
+          {
+            id: 'as-67',
+            telugu: "67. ఓం వనజనాభిపాయ నమః",
+            transliteration: "67. Om Vanajanabhipaya Namah"
+          },
+          {
+            id: 'as-68',
+            telugu: "68. ఓం పాశహస్తాయ నమః",
+            transliteration: "68. Om Pashahastaya Namah"
+          },
+          {
+            id: 'as-69',
+            telugu: "69. ఓం భయాపహాయ నమః",
+            transliteration: "69. Om Bhayapahaya Namah"
+          },
+          {
+            id: 'as-70',
+            telugu: "70. ఓం బకారరూపాయ నమః",
+            transliteration: "70. Om Bakararoopaya Namah"
+          },
+          {
+            id: 'as-71',
+            telugu: "71. ఓం పాపఘ్నాయ నమః",
+            transliteration: "71. Om Papaghnaya Namah"
+          },
+          {
+            id: 'as-72',
+            telugu: "72. ఓం పాషండరుధిరాశనాయ నమః",
+            transliteration: "72. Om Pashandarudhirashanaya Namah"
+          },
+          {
+            id: 'as-73',
+            telugu: "73. ఓం పంచపాండవసంరక్షకాయ నమః",
+            transliteration: "73. Om Panchapandavasamrakshakaya Namah"
+          },
+          {
+            id: 'as-74',
+            telugu: "74. ఓం పరపాపవినాశకాయ నమః",
+            transliteration: "74. Om Parapapavinashakaya Namah"
+          },
+          {
+            id: 'as-75',
+            telugu: "75. ఓం పంచవక్త్రకుమారాయ నమః",
+            transliteration: "75. Om Panchavakktrakumaraya Namah"
+          },
+          {
+            id: 'as-76',
+            telugu: "76. ఓం పంచాక్షరపరాయణాయ నమః",
+            transliteration: "76. Om Panchaksharaparayanaya Namah"
+          },
+          {
+            id: 'as-77',
+            telugu: "77. ఓం పండితాయ నమః",
+            transliteration: "77. Om Panditaya Namah"
+          },
+          {
+            id: 'as-78',
+            telugu: "78. ఓం శ్రీధరసుతాయ నమః",
+            transliteration: "78. Om Shreedharasutaya Namah"
+          },
+          {
+            id: 'as-79',
+            telugu: "79. ఓం న్యాయాయ నమః",
+            transliteration: "79. Om Nyayaya Namah"
+          },
+          {
+            id: 'as-80',
+            telugu: "80. ఓం కవచినే నమః",
+            transliteration: "80. Om Kavachine Namah"
+          },
+          {
+            id: 'as-81',
+            telugu: "81. ఓం కరీణామధిపాయ నమః",
+            transliteration: "81. Om Kareenamadhipaya Namah"
+          },
+          {
+            id: 'as-82',
+            telugu: "82. ఓం కాండయుజుషే నమః",
+            transliteration: "82. Om Kandayujushe Namah"
+          },
+          {
+            id: 'as-83',
+            telugu: "83. ఓం తర్పణప్రియాయ నమః",
+            transliteration: "83. Om Tarpanapriyaya Namah"
+          },
+          {
+            id: 'as-84',
+            telugu: "84. ఓం శ్యామరూపాయ నమః",
+            transliteration: "84. Om Shyamaroopaya Namah"
+          },
+          {
+            id: 'as-85',
+            telugu: "85. ఓం నవ్యధన్యాయ నమః",
+            transliteration: "85. Om Navyadhanyaya Namah"
+          },
+          {
+            id: 'as-86',
+            telugu: "86. ఓం సత్యంతాపవినాశకాయ నమః",
+            transliteration: "86. Om Satyantapavinashakaya Namah"
+          },
+          {
+            id: 'as-87',
+            telugu: "87. ఓం వ్యాఘ్రచర్మధరాయ నమః",
+            transliteration: "87. Om Vyaghracharmadharaya Namah"
+          },
+          {
+            id: 'as-88',
+            telugu: "88. ఓం శూలినే నమః",
+            transliteration: "88. Om Shooline Namah"
+          },
+          {
+            id: 'as-89',
+            telugu: "89. ఓం కృపాళాయ నమః",
+            transliteration: "89. Om Kripalaya Namah"
+          },
+          {
+            id: 'as-90',
+            telugu: "90. ఓం వేణవదనాయ నమః",
+            transliteration: "90. Om Venavadanaya Namah"
+          },
+          {
+            id: 'as-91',
+            telugu: "91. ఓం కలకంఠాయ నమః",
+            transliteration: "91. Om Kalakanthaya Namah"
+          },
+          {
+            id: 'as-92',
+            telugu: "92. ఓం కళరవాయ నమః",
+            transliteration: "92. Om Kalaravaya Namah"
+          },
+          {
+            id: 'as-93',
+            telugu: "93. ఓం కిరీటాదివిభూషితాయ నమః",
+            transliteration: "93. Om Kireetadivibhooshitaya Namah"
+          },
+          {
+            id: 'as-94',
+            telugu: "94. ఓం ధూర్జటినే నమః",
+            transliteration: "94. Om Dhoorjatine Namah"
+          },
+          {
+            id: 'as-95',
+            telugu: "95. ఓం వీరనిలయాయ నమః",
+            transliteration: "95. Om Veeranilayaya Namah"
+          },
+          {
+            id: 'as-96',
+            telugu: "96. ఓం వీరాయ నమః",
+            transliteration: "96. Om Veeraya Namah"
+          },
+          {
+            id: 'as-97',
+            telugu: "97. ఓం వీరేంద్రవందితాయ నమః",
+            transliteration: "97. Om Veerendravanditaya Namah"
+          },
+          {
+            id: 'as-98',
+            telugu: "98. ఓం విశ్వరూపాయ నమః",
+            transliteration: "98. Om Vishwaroopaya Namah"
+          },
+          {
+            id: 'as-99',
+            telugu: "99. ఓం వీరపతయే నమః",
+            transliteration: "99. Om Veerapataye Namah"
+          },
+          {
+            id: 'as-100',
+            telugu: "100. ఓం వివిధార్థఫలప్రదాయ నమః",
+            transliteration: "100. Om Vividharthaphalapradaya Namah"
+          },
+          {
+            id: 'as-101',
+            telugu: "101. ఓం మహారూపాయ నమః",
+            transliteration: "101. Om Maharoopaya Namah"
+          },
+          {
+            id: 'as-102',
+            telugu: "102. ఓం చతుర్భాహవే నమః",
+            transliteration: "102. Om Chaturbhahave Namah"
+          },
+          {
+            id: 'as-103',
+            telugu: "103. ఓం పరపాశవిమోచకాయ నమః",
+            transliteration: "103. Om Parapashavimochakaya Namah"
+          },
+          {
+            id: 'as-104',
+            telugu: "104. ఓం నాగకుండలధరాయ నమః",
+            transliteration: "104. Om Nagakundaladharaya Namah"
+          },
+          {
+            id: 'as-105',
+            telugu: "105. ఓం కిరీటాయ నమః",
+            transliteration: "105. Om Kireetaya Namah"
+          },
+          {
+            id: 'as-106',
+            telugu: "106. ఓం జటాధరాయ నమః",
+            transliteration: "106. Om Jatadharaya Namah"
+          },
+          {
+            id: 'as-107',
+            telugu: "107. ఓం నాగాలంకారసంయుక్తాయ నమః",
+            transliteration: "107. Om Nagalankarasamyuktaya Namah"
+          },
+          {
+            id: 'as-108',
+            telugu: "108. ఓం నానారత్నవిభూషితరత్నాయ నమః",
+            transliteration: "108. Om Nanaratnavibhooshitaratnaya Namah"
+          }
+        ]
+      },
+      {
+        title: 'అయ్యప్ప స్వామి పుష్పార్చన సమర్పణ',
+        mantras: [
+          {
+            id: 'as-closing',
+            telugu: "ఓం శ్రీ పూర్ణ పుష్కలాంబ సమేత\nశ్రీహరిహర పుత్ర అయ్యప్ప స్వామినే నమః\nనానావిధ పరిమళ పత్ర పుష్పాణి సమర్పయామి",
+            transliteration: "Om Shri Poorna Pushkalamba Sameta Shri Hariharaputra Ayyappa Swamine Namah Nanavidha Parimala Patra Pushpani Samarpayami",
+            meaning: "శ్రీ పూర్ణ పుష్కలాంబ సమేత శ్రీ హరిహరపుత్ర అయ్యప్ప స్వామి వారి పాదారవిందములకు అష్టోత్తర శతనామావళి నానావిధ పరిమళ పత్ర పుష్పములను సమర్పించుచున్నాను."
           }
         ]
       }
