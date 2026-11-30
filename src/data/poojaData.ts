@@ -2332,7 +2332,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             id: 'as-23',
             telugu: "23. ఓం క్రూరదృష్టయే నమః",
-            transliteration: "23. Om Kroradrishtaye Namah"
+            transliteration: "23. Om Krooradrishtaye Namah"
           },
           {
             id: 'as-24',
@@ -2592,7 +2592,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           {
             id: 'as-75',
             telugu: "75. ఓం పంచవక్త్రకుమారాయ నమః",
-            transliteration: "75. Om Panchavakktrakumaraya Namah"
+            transliteration: "75. Om Panchavaktrakumaraya Namah"
           },
           {
             id: 'as-76',
