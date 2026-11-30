@@ -1,0 +1,6 @@
+# Copy to release-signing.properties and use your private upload key credentials.
+# Never commit the real properties file or keystore.
+storeFile=keystores/tatvamasi-upload.jks
+storePassword=REPLACE_WITH_PRIVATE_PASSWORD
+keyAlias=tatvamasi-upload
+keyPassword=REPLACE_WITH_PRIVATE_PASSWORD
