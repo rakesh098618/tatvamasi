@@ -1430,7 +1430,566 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 4. AYYAPPA POOJA VIDHANAM (Shodashopachara)
+  // 4. LAKSHMI ASHTOTTARAM (108 Complete)
+  {
+    id: 'lakshmi-ashtottaram',
+    titleTelugu: 'శ్రీ మహాలక్ష్మి అష్టోత్తర శత నామావళి',
+    titleEnglish: 'Sri Mahalakshmi Ashtottaram',
+    subtitle: 'అష్టలక్ష్మీ స్వరూపిణి శ్రీ లక్ష్మీదేవి 108 దివ్య నామావళి',
+    icon: 'Sparkles',
+    durationMinutes: 12,
+    featured: true,
+    category: 'ammavaru',
+    sections: [
+      {
+        title: 'శ్రీ మహాలక్ష్మి అష్టోత్తర శత నామావళి (108)',
+        description: 'ఓం శ్రీ మహాలక్ష్మ్యై నమః - సకల ఐశ్వర్య సిద్ధి కొరకు పుష్పార్చన',
+        mantras: [
+          {
+            "id": "la-ash-1",
+            "telugu": "1. ఓం శ్రీ ప్రకృత్యై నమః",
+            "transliteration": "1. Om Shri Prakrityai Namah"
+          },
+          {
+            "id": "la-ash-2",
+            "telugu": "2. ఓం వికృత్యై నమః",
+            "transliteration": "2. Om Vikrityai Namah"
+          },
+          {
+            "id": "la-ash-3",
+            "telugu": "3. ఓం విద్యాయై నమః",
+            "transliteration": "3. Om Vidyayai Namah"
+          },
+          {
+            "id": "la-ash-4",
+            "telugu": "4. ఓం సర్వభూతహితప్రదాయై నమః",
+            "transliteration": "4. Om Sarvabhootahitapradayai Namah"
+          },
+          {
+            "id": "la-ash-5",
+            "telugu": "5. ఓం శ్రద్ధాయై నమః",
+            "transliteration": "5. Om Shraddhayai Namah"
+          },
+          {
+            "id": "la-ash-6",
+            "telugu": "6. ఓం విభూత్యై నమః",
+            "transliteration": "6. Om Vibhootyai Namah"
+          },
+          {
+            "id": "la-ash-7",
+            "telugu": "7. ఓం సురభ్యై నమః",
+            "transliteration": "7. Om Surabhyai Namah"
+          },
+          {
+            "id": "la-ash-8",
+            "telugu": "8. ఓం పరమాత్మికాయై నమః",
+            "transliteration": "8. Om Paramatmikayai Namah"
+          },
+          {
+            "id": "la-ash-9",
+            "telugu": "9. ఓం వాచే నమః",
+            "transliteration": "9. Om Vaache Namah"
+          },
+          {
+            "id": "la-ash-10",
+            "telugu": "10. ఓం పద్మాలయాయై నమః",
+            "transliteration": "10. Om Padmalayayai Namah"
+          },
+          {
+            "id": "la-ash-11",
+            "telugu": "11. ఓం పద్మాయై నమః",
+            "transliteration": "11. Om Padmayai Namah"
+          },
+          {
+            "id": "la-ash-12",
+            "telugu": "12. ఓం శుచయే నమః",
+            "transliteration": "12. Om Shuchaye Namah"
+          },
+          {
+            "id": "la-ash-13",
+            "telugu": "13. ఓం స్వాహాయై నమః",
+            "transliteration": "13. Om Swahayai Namah"
+          },
+          {
+            "id": "la-ash-14",
+            "telugu": "14. ఓం స్వధాయై నమః",
+            "transliteration": "14. Om Swadhayai Namah"
+          },
+          {
+            "id": "la-ash-15",
+            "telugu": "15. ఓం సుధాయై నమః",
+            "transliteration": "15. Om Sudhayai Namah"
+          },
+          {
+            "id": "la-ash-16",
+            "telugu": "16. ఓం ధన్యాయై నమః",
+            "transliteration": "16. Om Dhanyayai Namah"
+          },
+          {
+            "id": "la-ash-17",
+            "telugu": "17. ఓం హిరణ్మయ్యై నమః",
+            "transliteration": "17. Om Hiranmayyai Namah"
+          },
+          {
+            "id": "la-ash-18",
+            "telugu": "18. ఓం లక్ష్మ్యై నమః",
+            "transliteration": "18. Om Lakshmyai Namah"
+          },
+          {
+            "id": "la-ash-19",
+            "telugu": "19. ఓం నిత్యపుష్టాయై నమః",
+            "transliteration": "19. Om Nityapushtayai Namah"
+          },
+          {
+            "id": "la-ash-20",
+            "telugu": "20. ఓం విభావర్యై నమః",
+            "transliteration": "20. Om Vibhavaryai Namah"
+          },
+          {
+            "id": "la-ash-21",
+            "telugu": "21. ఓం అదిత్యై నమః",
+            "transliteration": "21. Om Adityai Namah"
+          },
+          {
+            "id": "la-ash-22",
+            "telugu": "22. ఓం దిత్యై నమః",
+            "transliteration": "22. Om Dityai Namah"
+          },
+          {
+            "id": "la-ash-23",
+            "telugu": "23. ఓం దీప్తాయై నమః",
+            "transliteration": "23. Om Deeptayai Namah"
+          },
+          {
+            "id": "la-ash-24",
+            "telugu": "24. ఓం వసుధాయై నమః",
+            "transliteration": "24. Om Vasudhayai Namah"
+          },
+          {
+            "id": "la-ash-25",
+            "telugu": "25. ఓం వసుధారిణ్యై నమః",
+            "transliteration": "25. Om Vasudharinyai Namah"
+          },
+          {
+            "id": "la-ash-26",
+            "telugu": "26. ఓం కమలాయై నమః",
+            "transliteration": "26. Om Kamalayai Namah"
+          },
+          {
+            "id": "la-ash-27",
+            "telugu": "27. ఓం కాంతాయై నమః",
+            "transliteration": "27. Om Kantayai Namah"
+          },
+          {
+            "id": "la-ash-28",
+            "telugu": "28. ఓం కామాక్ష్యై నమః",
+            "transliteration": "28. Om Kamakshyai Namah"
+          },
+          {
+            "id": "la-ash-29",
+            "telugu": "29. ఓం క్రోధసంభవాయై నమః",
+            "transliteration": "29. Om Krodhasambhavayai Namah"
+          },
+          {
+            "id": "la-ash-30",
+            "telugu": "30. ఓం అనుగ్రహప్రదాయై నమః",
+            "transliteration": "30. Om Anugrahapradayai Namah"
+          },
+          {
+            "id": "la-ash-31",
+            "telugu": "31. ఓం బుద్ధయే నమః",
+            "transliteration": "31. Om Buddhaye Namah"
+          },
+          {
+            "id": "la-ash-32",
+            "telugu": "32. ఓం అనఘాయై నమః",
+            "transliteration": "32. Om Anaghayai Namah"
+          },
+          {
+            "id": "la-ash-33",
+            "telugu": "33. ఓం హరివల్లభాయై నమః",
+            "transliteration": "33. Om Harivallabhayai Namah"
+          },
+          {
+            "id": "la-ash-34",
+            "telugu": "34. ఓం అశోకాయై నమః",
+            "transliteration": "34. Om Ashokayai Namah"
+          },
+          {
+            "id": "la-ash-35",
+            "telugu": "35. ఓం అమృతాయై నమః",
+            "transliteration": "35. Om Amritayai Namah"
+          },
+          {
+            "id": "la-ash-36",
+            "telugu": "36. ఓం దీప్తాయై నమః",
+            "transliteration": "36. Om Deeptayai Namah"
+          },
+          {
+            "id": "la-ash-37",
+            "telugu": "37. ఓం లోకశోకవినాశిన్యై నమః",
+            "transliteration": "37. Om Lokashokavinashinyai Namah"
+          },
+          {
+            "id": "la-ash-38",
+            "telugu": "38. ఓం ధర్మనిలయాయై నమః",
+            "transliteration": "38. Om Dharmanilayayai Namah"
+          },
+          {
+            "id": "la-ash-39",
+            "telugu": "39. ఓం కరుణాయై నమః",
+            "transliteration": "39. Om Karunayai Namah"
+          },
+          {
+            "id": "la-ash-40",
+            "telugu": "40. ఓం లోకమాత్రే నమః",
+            "transliteration": "40. Om Lokamatre Namah"
+          },
+          {
+            "id": "la-ash-41",
+            "telugu": "41. ఓం పద్మప్రియాయై నమః",
+            "transliteration": "41. Om Padmapriyayai Namah"
+          },
+          {
+            "id": "la-ash-42",
+            "telugu": "42. ఓం పద్మహస్తాయై నమః",
+            "transliteration": "42. Om Padmahastayai Namah"
+          },
+          {
+            "id": "la-ash-43",
+            "telugu": "43. ఓం పద్మాక్ష్యై నమః",
+            "transliteration": "43. Om Padmakshyai Namah"
+          },
+          {
+            "id": "la-ash-44",
+            "telugu": "44. ఓం పద్మసుందర్యై నమః",
+            "transliteration": "44. Om Padmasundaryai Namah"
+          },
+          {
+            "id": "la-ash-45",
+            "telugu": "45. ఓం పద్మోద్భవాయై నమః",
+            "transliteration": "45. Om Padmodbhavayai Namah"
+          },
+          {
+            "id": "la-ash-46",
+            "telugu": "46. ఓం పద్మముఖ్యై నమః",
+            "transliteration": "46. Om Padmamukhyai Namah"
+          },
+          {
+            "id": "la-ash-47",
+            "telugu": "47. ఓం పద్మనాభప్రియాయై నమః",
+            "transliteration": "47. Om Padmanabhapriyayai Namah"
+          },
+          {
+            "id": "la-ash-48",
+            "telugu": "48. ఓం రమాయై నమః",
+            "transliteration": "48. Om Ramayai Namah"
+          },
+          {
+            "id": "la-ash-49",
+            "telugu": "49. ఓం పద్మమాలాధరాయై నమః",
+            "transliteration": "49. Om Padmamaladharayai Namah"
+          },
+          {
+            "id": "la-ash-50",
+            "telugu": "50. ఓం దేవ్యై నమః",
+            "transliteration": "50. Om Devyai Namah"
+          },
+          {
+            "id": "la-ash-51",
+            "telugu": "51. ఓం పద్మిన్యై నమః",
+            "transliteration": "51. Om Padminyai Namah"
+          },
+          {
+            "id": "la-ash-52",
+            "telugu": "52. ఓం పద్మగంధిన్యై నమః",
+            "transliteration": "52. Om Padmagandhinyai Namah"
+          },
+          {
+            "id": "la-ash-53",
+            "telugu": "53. ఓం పుణ్యగంధాయై నమః",
+            "transliteration": "53. Om Punyagandhayai Namah"
+          },
+          {
+            "id": "la-ash-54",
+            "telugu": "54. ఓం సుప్రసన్నాయై నమః",
+            "transliteration": "54. Om Suprasannayai Namah"
+          },
+          {
+            "id": "la-ash-55",
+            "telugu": "55. ఓం ప్రసాదాభిముఖ్యై నమః",
+            "transliteration": "55. Om Prasadabhimukhyai Namah"
+          },
+          {
+            "id": "la-ash-56",
+            "telugu": "56. ఓం ప్రభాయై నమః",
+            "transliteration": "56. Om Prabhayai Namah"
+          },
+          {
+            "id": "la-ash-57",
+            "telugu": "57. ఓం చంద్రవదనాయై నమః",
+            "transliteration": "57. Om Chandravadanayai Namah"
+          },
+          {
+            "id": "la-ash-58",
+            "telugu": "58. ఓం చంద్రాయై నమః",
+            "transliteration": "58. Om Chandrayai Namah"
+          },
+          {
+            "id": "la-ash-59",
+            "telugu": "59. ఓం చంద్రసహోదర్యై నమః",
+            "transliteration": "59. Om Chandrasahodaryai Namah"
+          },
+          {
+            "id": "la-ash-60",
+            "telugu": "60. ఓం చతుర్భుజాయై నమః",
+            "transliteration": "60. Om Chaturbhujayai Namah"
+          },
+          {
+            "id": "la-ash-61",
+            "telugu": "61. ఓం చంద్రరూపాయై నమః",
+            "transliteration": "61. Om Chandraroopayai Namah"
+          },
+          {
+            "id": "la-ash-62",
+            "telugu": "62. ఓం ఇందిరాయై నమః",
+            "transliteration": "62. Om Indirayai Namah"
+          },
+          {
+            "id": "la-ash-63",
+            "telugu": "63. ఓం ఇందుశీతలాయై నమః",
+            "transliteration": "63. Om Indusheetalayai Namah"
+          },
+          {
+            "id": "la-ash-64",
+            "telugu": "64. ఓం ఆహ్లాదజనన్యై నమః",
+            "transliteration": "64. Om Aahladajananyai Namah"
+          },
+          {
+            "id": "la-ash-65",
+            "telugu": "65. ఓం పుష్ట్యై నమః",
+            "transliteration": "65. Om Pushtyai Namah"
+          },
+          {
+            "id": "la-ash-66",
+            "telugu": "66. ఓం శివాయై నమః",
+            "transliteration": "66. Om Shivayai Namah"
+          },
+          {
+            "id": "la-ash-67",
+            "telugu": "67. ఓం శివకర్యై నమః",
+            "transliteration": "67. Om Shivakaryai Namah"
+          },
+          {
+            "id": "la-ash-68",
+            "telugu": "68. ఓం సత్యై నమః",
+            "transliteration": "68. Om Satyai Namah"
+          },
+          {
+            "id": "la-ash-69",
+            "telugu": "69. ఓం విమలాయై నమః",
+            "transliteration": "69. Om Vimalayai Namah"
+          },
+          {
+            "id": "la-ash-70",
+            "telugu": "70. ఓం విశ్వజనన్యై నమః",
+            "transliteration": "70. Om Vishwajananyai Namah"
+          },
+          {
+            "id": "la-ash-71",
+            "telugu": "71. ఓం తుష్ట్యై నమః",
+            "transliteration": "71. Om Tushtyai Namah"
+          },
+          {
+            "id": "la-ash-72",
+            "telugu": "72. ఓం దారిద్ర్యనాశిన్యై నమః",
+            "transliteration": "72. Om Daridryanashinyai Namah"
+          },
+          {
+            "id": "la-ash-73",
+            "telugu": "73. ఓం ప్రీతిపుష్కరిణ్యై నమః",
+            "transliteration": "73. Om Preetipushkarinyai Namah"
+          },
+          {
+            "id": "la-ash-74",
+            "telugu": "74. ఓం శాంతాయై నమః",
+            "transliteration": "74. Om Shantayai Namah"
+          },
+          {
+            "id": "la-ash-75",
+            "telugu": "75. ఓం శుక్లమాల్యాంబరాయై నమః",
+            "transliteration": "75. Om Shuklamalyambarayai Namah"
+          },
+          {
+            "id": "la-ash-76",
+            "telugu": "76. ఓం శ్రియై నమః",
+            "transliteration": "76. Om Shriyai Namah"
+          },
+          {
+            "id": "la-ash-77",
+            "telugu": "77. ఓం భాస్కర్యై నమః",
+            "transliteration": "77. Om Bhaskaryai Namah"
+          },
+          {
+            "id": "la-ash-78",
+            "telugu": "78. ఓం బిల్వనిలయాయై నమః",
+            "transliteration": "78. Om Bilvanilayayai Namah"
+          },
+          {
+            "id": "la-ash-79",
+            "telugu": "79. ఓం వరారోహాయై నమః",
+            "transliteration": "79. Om Vararohayai Namah"
+          },
+          {
+            "id": "la-ash-80",
+            "telugu": "80. ఓం యశస్విన్యై నమః",
+            "transliteration": "80. Om Yashaswinyai Namah"
+          },
+          {
+            "id": "la-ash-81",
+            "telugu": "81. ఓం వసుంధరాయై నమః",
+            "transliteration": "81. Om Vasundharayai Namah"
+          },
+          {
+            "id": "la-ash-82",
+            "telugu": "82. ఓం ఉదారాంగాయై నమః",
+            "transliteration": "82. Om Udarangayai Namah"
+          },
+          {
+            "id": "la-ash-83",
+            "telugu": "83. ఓం హరిణ్యై నమః",
+            "transliteration": "83. Om Harinyai Namah"
+          },
+          {
+            "id": "la-ash-84",
+            "telugu": "84. ఓం హేమమాలిన్యై నమః",
+            "transliteration": "84. Om Hemamalinyai Namah"
+          },
+          {
+            "id": "la-ash-85",
+            "telugu": "85. ఓం ధనధాన్యకర్యై నమః",
+            "transliteration": "85. Om Dhanadhanyakaryai Namah"
+          },
+          {
+            "id": "la-ash-86",
+            "telugu": "86. ఓం సిద్ధయే నమః",
+            "transliteration": "86. Om Siddhaye Namah"
+          },
+          {
+            "id": "la-ash-87",
+            "telugu": "87. ఓం స్త్రైణసౌమ్యాయై నమః",
+            "transliteration": "87. Om Strainasaumyayai Namah"
+          },
+          {
+            "id": "la-ash-88",
+            "telugu": "88. ఓం శుభప్రదాయై నమః",
+            "transliteration": "88. Om Shubhapradayai Namah"
+          },
+          {
+            "id": "la-ash-89",
+            "telugu": "89. ఓం నృపవేశ్మగతానందాయై నమః",
+            "transliteration": "89. Om Nripaveshmagatanandayai Namah"
+          },
+          {
+            "id": "la-ash-90",
+            "telugu": "90. ఓం వరలక్ష్మ్యై నమః",
+            "transliteration": "90. Om Varalakshmyai Namah"
+          },
+          {
+            "id": "la-ash-91",
+            "telugu": "91. ఓం వసుప్రదాయై నమః",
+            "transliteration": "91. Om Vasupradayai Namah"
+          },
+          {
+            "id": "la-ash-92",
+            "telugu": "92. ఓం శుభాయై నమః",
+            "transliteration": "92. Om Shubhayai Namah"
+          },
+          {
+            "id": "la-ash-93",
+            "telugu": "93. ఓం హిరణ్యప్రాకారాయై నమః",
+            "transliteration": "93. Om Hiranyaprakarayai Namah"
+          },
+          {
+            "id": "la-ash-94",
+            "telugu": "94. ఓం సముద్రతనయాయై నమః",
+            "transliteration": "94. Om Samudratanayayai Namah"
+          },
+          {
+            "id": "la-ash-95",
+            "telugu": "95. ఓం జయాయై నమః",
+            "transliteration": "95. Om Jayayai Namah"
+          },
+          {
+            "id": "la-ash-96",
+            "telugu": "96. ఓం మంగళాదేవ్యై నమః",
+            "transliteration": "96. Om Mangaladevyai Namah"
+          },
+          {
+            "id": "la-ash-97",
+            "telugu": "97. ఓం విష్ణువక్షఃస్థలస్థితాయై నమః",
+            "transliteration": "97. Om Vishnuvakshassthalasthitayai Namah"
+          },
+          {
+            "id": "la-ash-98",
+            "telugu": "98. ఓం విష్ణుపత్న్యై నమః",
+            "transliteration": "98. Om Vishnupatnyai Namah"
+          },
+          {
+            "id": "la-ash-99",
+            "telugu": "99. ఓం ప్రసన్నాక్ష్యై నమః",
+            "transliteration": "99. Om Prasannakshyai Namah"
+          },
+          {
+            "id": "la-ash-100",
+            "telugu": "100. ఓం నారాయణసమాశ్రితాయై నమః",
+            "transliteration": "100. Om Narayanasamashritayai Namah"
+          },
+          {
+            "id": "la-ash-101",
+            "telugu": "101. ఓం దారిద్ర్యధ్వంసిన్యై నమః",
+            "transliteration": "101. Om Daridryadhwansinyai Namah"
+          },
+          {
+            "id": "la-ash-102",
+            "telugu": "102. ఓం దేవ్యై నమః",
+            "transliteration": "102. Om Devyai Namah"
+          },
+          {
+            "id": "la-ash-103",
+            "telugu": "103. ఓం సర్వోపద్రవవారిణ్యై నమః",
+            "transliteration": "103. Om Sarvopadravavarinyai Namah"
+          },
+          {
+            "id": "la-ash-104",
+            "telugu": "104. ఓం నవదుర్గాయై నమః",
+            "transliteration": "104. Om Navadurgayai Namah"
+          },
+          {
+            "id": "la-ash-105",
+            "telugu": "105. ఓం మహాకాళ్యై నమః",
+            "transliteration": "105. Om Mahakalyai Namah"
+          },
+          {
+            "id": "la-ash-106",
+            "telugu": "106. ఓం బ్రహ్మవిష్ణుశివాత్మికాయై నమః",
+            "transliteration": "106. Om Brahmavishnushivatmikayai Namah"
+          },
+          {
+            "id": "la-ash-107",
+            "telugu": "107. ఓం త్రికాలజ్ఞానసంపన్నాయై నమః",
+            "transliteration": "107. Om Trikalajnanasampannayai Namah"
+          },
+          {
+            "id": "la-ash-108",
+            "telugu": "108. ఓం భువనేశ్వర్యై నమః",
+            "transliteration": "108. Om Bhuvaneshvaryai Namah"
+          }
+        ]
+      }
+    ]
+  },
+  // 5. AYYAPPA POOJA VIDHANAM (Shodashopachara)
   {
     id: 'ayyappa-pooja',
     titleTelugu: 'అయ్యప్ప నిత్య పూజా విధానం',
@@ -1540,7 +2099,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 5. AYYAPPA ANGA POOJA
+  // 6. AYYAPPA ANGA POOJA
   {
     id: 'anga-pooja',
     titleTelugu: 'అయ్యప్ప అంగ పూజ',
@@ -1733,7 +2292,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 6. SHARANU GOSHA (108 Complete)
+  // 7. SHARANU GOSHA (108 Complete)
   {
     id: 'sharanu-gosha',
     titleTelugu: '108 శరణు ఘోష',
@@ -2193,7 +2752,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 7. AYYAPPA ASHTOTTARAM (108 Complete)
+  // 8. AYYAPPA ASHTOTTARAM (108 Complete)
   {
     id: 'ashtottaram',
     titleTelugu: 'అయ్యప్ప అష్టోత్తర శత నామావళి',
@@ -2774,7 +3333,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-    // 8. BHUTHANATHA PANCHARATNAM
+    // 9. BHUTHANATHA PANCHARATNAM
   {
     id: 'bhuthanatha-pancharatnam',
     titleTelugu: 'భూతనాథ పంచరత్నం (లోకవీరం మహాపూజ్యం)',
@@ -2858,7 +3417,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 9. MANGALA HARATHI
+  // 10. MANGALA HARATHI
   {
     id: 'mangala-harathi',
     titleTelugu: 'మంగళ హారతి',
@@ -2886,7 +3445,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 10. MANTRAPUSHPAM
+  // 11. MANTRAPUSHPAM
   {
     id: 'mantrapushpam',
     titleTelugu: 'మంత్రపుష్పం',
@@ -2914,7 +3473,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 11. ATMA PRADAKSHINA
+  // 12. ATMA PRADAKSHINA
   {
     id: 'atma-pradakshina',
     titleTelugu: 'ఆత్మ ప్రదక్షిణ నమస్కారం',
@@ -2942,7 +3501,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-    // 12. KSHAMAPANA MANTRAM
+    // 13. KSHAMAPANA MANTRAM
   {
     id: 'kshamapana-mantram',
     titleTelugu: 'క్షమాపణ మంత్రం (పూజా సమాప్తి)',
@@ -3008,7 +3567,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 13. HARIVARASANAM
+  // 14. HARIVARASANAM
   {
     id: 'harivarasanam',
     titleTelugu: 'హరివరాసనం (విశ్వమోహనం)',
@@ -3067,7 +3626,7 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
       }
     ]
   },
-  // 14. PADI PAATALU
+  // 15. PADI PAATALU
   {
     id: 'padi-paatalu',
     titleTelugu: 'పదునెట్టాంపడి (18 మెట్ల పాటలు)',
@@ -3087,565 +3646,6 @@ export const POOJA_CATEGORIES: PoojaCategory[] = [
           },
         ],
       },
-    ]
-  },
-  // 15. LAKSHMI ASHTOTTARAM (108 Complete)
-  {
-    id: 'lakshmi-ashtottaram',
-    titleTelugu: 'శ్రీ మహాలక్ష్మి అష్టోత్తర శత నామావళి',
-    titleEnglish: 'Sri Mahalakshmi Ashtottaram',
-    subtitle: 'అష్టలక్ష్మీ స్వరూపిణి శ్రీ లక్ష్మీదేవి 108 దివ్య నామావళి',
-    icon: 'Sparkles',
-    durationMinutes: 12,
-    featured: true,
-    category: 'ammavaru',
-    sections: [
-      {
-        title: 'శ్రీ మహాలక్ష్మి అష్టోత్తర శత నామావళి (108)',
-        description: 'ఓం శ్రీ మహాలక్ష్మ్యై నమః - సకల ఐశ్వర్య సిద్ధి కొరకు పుష్పార్చన',
-        mantras: [
-          {
-            "id": "la-ash-1",
-            "telugu": "1. ఓం శ్రీ ప్రకృత్యై నమః",
-            "transliteration": "1. Om Shri Prakrityai Namah"
-          },
-          {
-            "id": "la-ash-2",
-            "telugu": "2. ఓం వికృత్యై నమః",
-            "transliteration": "2. Om Vikrityai Namah"
-          },
-          {
-            "id": "la-ash-3",
-            "telugu": "3. ఓం విద్యాయై నమః",
-            "transliteration": "3. Om Vidyayai Namah"
-          },
-          {
-            "id": "la-ash-4",
-            "telugu": "4. ఓం సర్వభూతహితప్రదాయై నమః",
-            "transliteration": "4. Om Sarvabhootahitapradayai Namah"
-          },
-          {
-            "id": "la-ash-5",
-            "telugu": "5. ఓం శ్రద్ధాయై నమః",
-            "transliteration": "5. Om Shraddhayai Namah"
-          },
-          {
-            "id": "la-ash-6",
-            "telugu": "6. ఓం విభూత్యై నమః",
-            "transliteration": "6. Om Vibhootyai Namah"
-          },
-          {
-            "id": "la-ash-7",
-            "telugu": "7. ఓం సురభ్యై నమః",
-            "transliteration": "7. Om Surabhyai Namah"
-          },
-          {
-            "id": "la-ash-8",
-            "telugu": "8. ఓం పరమాత్మికాయై నమః",
-            "transliteration": "8. Om Paramatmikayai Namah"
-          },
-          {
-            "id": "la-ash-9",
-            "telugu": "9. ఓం వాచే నమః",
-            "transliteration": "9. Om Vaache Namah"
-          },
-          {
-            "id": "la-ash-10",
-            "telugu": "10. ఓం పద్మాలయాయై నమః",
-            "transliteration": "10. Om Padmalayayai Namah"
-          },
-          {
-            "id": "la-ash-11",
-            "telugu": "11. ఓం పద్మాయై నమః",
-            "transliteration": "11. Om Padmayai Namah"
-          },
-          {
-            "id": "la-ash-12",
-            "telugu": "12. ఓం శుచయే నమః",
-            "transliteration": "12. Om Shuchaye Namah"
-          },
-          {
-            "id": "la-ash-13",
-            "telugu": "13. ఓం స్వాహాయై నమః",
-            "transliteration": "13. Om Swahayai Namah"
-          },
-          {
-            "id": "la-ash-14",
-            "telugu": "14. ఓం స్వధాయై నమః",
-            "transliteration": "14. Om Swadhayai Namah"
-          },
-          {
-            "id": "la-ash-15",
-            "telugu": "15. ఓం సుధాయై నమః",
-            "transliteration": "15. Om Sudhayai Namah"
-          },
-          {
-            "id": "la-ash-16",
-            "telugu": "16. ఓం ధన్యాయై నమః",
-            "transliteration": "16. Om Dhanyayai Namah"
-          },
-          {
-            "id": "la-ash-17",
-            "telugu": "17. ఓం హిరణ్మయ్యై నమః",
-            "transliteration": "17. Om Hiranmayyai Namah"
-          },
-          {
-            "id": "la-ash-18",
-            "telugu": "18. ఓం లక్ష్మ్యై నమః",
-            "transliteration": "18. Om Lakshmyai Namah"
-          },
-          {
-            "id": "la-ash-19",
-            "telugu": "19. ఓం నిత్యపుష్టాయై నమః",
-            "transliteration": "19. Om Nityapushtayai Namah"
-          },
-          {
-            "id": "la-ash-20",
-            "telugu": "20. ఓం విభావర్యై నమః",
-            "transliteration": "20. Om Vibhavaryai Namah"
-          },
-          {
-            "id": "la-ash-21",
-            "telugu": "21. ఓం అదిత్యై నమః",
-            "transliteration": "21. Om Adityai Namah"
-          },
-          {
-            "id": "la-ash-22",
-            "telugu": "22. ఓం దిత్యై నమః",
-            "transliteration": "22. Om Dityai Namah"
-          },
-          {
-            "id": "la-ash-23",
-            "telugu": "23. ఓం దీప్తాయై నమః",
-            "transliteration": "23. Om Deeptayai Namah"
-          },
-          {
-            "id": "la-ash-24",
-            "telugu": "24. ఓం వసుధాయై నమః",
-            "transliteration": "24. Om Vasudhayai Namah"
-          },
-          {
-            "id": "la-ash-25",
-            "telugu": "25. ఓం వసుధారిణ్యై నమః",
-            "transliteration": "25. Om Vasudharinyai Namah"
-          },
-          {
-            "id": "la-ash-26",
-            "telugu": "26. ఓం కమలాయై నమః",
-            "transliteration": "26. Om Kamalayai Namah"
-          },
-          {
-            "id": "la-ash-27",
-            "telugu": "27. ఓం కాంతాయై నమః",
-            "transliteration": "27. Om Kantayai Namah"
-          },
-          {
-            "id": "la-ash-28",
-            "telugu": "28. ఓం కామాక్ష్యై నమః",
-            "transliteration": "28. Om Kamakshyai Namah"
-          },
-          {
-            "id": "la-ash-29",
-            "telugu": "29. ఓం క్రోధసంభవాయై నమః",
-            "transliteration": "29. Om Krodhasambhavayai Namah"
-          },
-          {
-            "id": "la-ash-30",
-            "telugu": "30. ఓం అనుగ్రహప్రదాయై నమః",
-            "transliteration": "30. Om Anugrahapradayai Namah"
-          },
-          {
-            "id": "la-ash-31",
-            "telugu": "31. ఓం బుద్ధయే నమః",
-            "transliteration": "31. Om Buddhaye Namah"
-          },
-          {
-            "id": "la-ash-32",
-            "telugu": "32. ఓం అనఘాయై నమః",
-            "transliteration": "32. Om Anaghayai Namah"
-          },
-          {
-            "id": "la-ash-33",
-            "telugu": "33. ఓం హరివల్లభాయై నమః",
-            "transliteration": "33. Om Harivallabhayai Namah"
-          },
-          {
-            "id": "la-ash-34",
-            "telugu": "34. ఓం అశోకాయై నమః",
-            "transliteration": "34. Om Ashokayai Namah"
-          },
-          {
-            "id": "la-ash-35",
-            "telugu": "35. ఓం అమృతాయై నమః",
-            "transliteration": "35. Om Amritayai Namah"
-          },
-          {
-            "id": "la-ash-36",
-            "telugu": "36. ఓం దీప్తాయై నమః",
-            "transliteration": "36. Om Deeptayai Namah"
-          },
-          {
-            "id": "la-ash-37",
-            "telugu": "37. ఓం లోకశోకవినాశిన్యై నమః",
-            "transliteration": "37. Om Lokashokavinashinyai Namah"
-          },
-          {
-            "id": "la-ash-38",
-            "telugu": "38. ఓం ధర్మనిలయాయై నమః",
-            "transliteration": "38. Om Dharmanilayayai Namah"
-          },
-          {
-            "id": "la-ash-39",
-            "telugu": "39. ఓం కరుణాయై నమః",
-            "transliteration": "39. Om Karunayai Namah"
-          },
-          {
-            "id": "la-ash-40",
-            "telugu": "40. ఓం లోకమాత్రే నమః",
-            "transliteration": "40. Om Lokamatre Namah"
-          },
-          {
-            "id": "la-ash-41",
-            "telugu": "41. ఓం పద్మప్రియాయై నమః",
-            "transliteration": "41. Om Padmapriyayai Namah"
-          },
-          {
-            "id": "la-ash-42",
-            "telugu": "42. ఓం పద్మహస్తాయై నమః",
-            "transliteration": "42. Om Padmahastayai Namah"
-          },
-          {
-            "id": "la-ash-43",
-            "telugu": "43. ఓం పద్మాక్ష్యై నమః",
-            "transliteration": "43. Om Padmakshyai Namah"
-          },
-          {
-            "id": "la-ash-44",
-            "telugu": "44. ఓం పద్మసుందర్యై నమః",
-            "transliteration": "44. Om Padmasundaryai Namah"
-          },
-          {
-            "id": "la-ash-45",
-            "telugu": "45. ఓం పద్మోద్భవాయై నమః",
-            "transliteration": "45. Om Padmodbhavayai Namah"
-          },
-          {
-            "id": "la-ash-46",
-            "telugu": "46. ఓం పద్మముఖ్యై నమః",
-            "transliteration": "46. Om Padmamukhyai Namah"
-          },
-          {
-            "id": "la-ash-47",
-            "telugu": "47. ఓం పద్మనాభప్రియాయై నమః",
-            "transliteration": "47. Om Padmanabhapriyayai Namah"
-          },
-          {
-            "id": "la-ash-48",
-            "telugu": "48. ఓం రమాయై నమః",
-            "transliteration": "48. Om Ramayai Namah"
-          },
-          {
-            "id": "la-ash-49",
-            "telugu": "49. ఓం పద్మమాలాధరాయై నమః",
-            "transliteration": "49. Om Padmamaladharayai Namah"
-          },
-          {
-            "id": "la-ash-50",
-            "telugu": "50. ఓం దేవ్యై నమః",
-            "transliteration": "50. Om Devyai Namah"
-          },
-          {
-            "id": "la-ash-51",
-            "telugu": "51. ఓం పద్మిన్యై నమః",
-            "transliteration": "51. Om Padminyai Namah"
-          },
-          {
-            "id": "la-ash-52",
-            "telugu": "52. ఓం పద్మగంధిన్యై నమః",
-            "transliteration": "52. Om Padmagandhinyai Namah"
-          },
-          {
-            "id": "la-ash-53",
-            "telugu": "53. ఓం పుణ్యగంధాయై నమః",
-            "transliteration": "53. Om Punyagandhayai Namah"
-          },
-          {
-            "id": "la-ash-54",
-            "telugu": "54. ఓం సుప్రసన్నాయై నమః",
-            "transliteration": "54. Om Suprasannayai Namah"
-          },
-          {
-            "id": "la-ash-55",
-            "telugu": "55. ఓం ప్రసాదాభిముఖ్యై నమః",
-            "transliteration": "55. Om Prasadabhimukhyai Namah"
-          },
-          {
-            "id": "la-ash-56",
-            "telugu": "56. ఓం ప్రభాయై నమః",
-            "transliteration": "56. Om Prabhayai Namah"
-          },
-          {
-            "id": "la-ash-57",
-            "telugu": "57. ఓం చంద్రవదనాయై నమః",
-            "transliteration": "57. Om Chandravadanayai Namah"
-          },
-          {
-            "id": "la-ash-58",
-            "telugu": "58. ఓం చంద్రాయై నమః",
-            "transliteration": "58. Om Chandrayai Namah"
-          },
-          {
-            "id": "la-ash-59",
-            "telugu": "59. ఓం చంద్రసహోదర్యై నమః",
-            "transliteration": "59. Om Chandrasahodaryai Namah"
-          },
-          {
-            "id": "la-ash-60",
-            "telugu": "60. ఓం చతుర్భుజాయై నమః",
-            "transliteration": "60. Om Chaturbhujayai Namah"
-          },
-          {
-            "id": "la-ash-61",
-            "telugu": "61. ఓం చంద్రరూపాయై నమః",
-            "transliteration": "61. Om Chandraroopayai Namah"
-          },
-          {
-            "id": "la-ash-62",
-            "telugu": "62. ఓం ఇందిరాయై నమః",
-            "transliteration": "62. Om Indirayai Namah"
-          },
-          {
-            "id": "la-ash-63",
-            "telugu": "63. ఓం ఇందుశీతలాయై నమః",
-            "transliteration": "63. Om Indusheetalayai Namah"
-          },
-          {
-            "id": "la-ash-64",
-            "telugu": "64. ఓం ఆహ్లాదజనన్యై నమః",
-            "transliteration": "64. Om Aahladajananyai Namah"
-          },
-          {
-            "id": "la-ash-65",
-            "telugu": "65. ఓం పుష్ట్యై నమః",
-            "transliteration": "65. Om Pushtyai Namah"
-          },
-          {
-            "id": "la-ash-66",
-            "telugu": "66. ఓం శివాయై నమః",
-            "transliteration": "66. Om Shivayai Namah"
-          },
-          {
-            "id": "la-ash-67",
-            "telugu": "67. ఓం శివకర్యై నమః",
-            "transliteration": "67. Om Shivakaryai Namah"
-          },
-          {
-            "id": "la-ash-68",
-            "telugu": "68. ఓం సత్యై నమః",
-            "transliteration": "68. Om Satyai Namah"
-          },
-          {
-            "id": "la-ash-69",
-            "telugu": "69. ఓం విమలాయై నమః",
-            "transliteration": "69. Om Vimalayai Namah"
-          },
-          {
-            "id": "la-ash-70",
-            "telugu": "70. ఓం విశ్వజనన్యై నమః",
-            "transliteration": "70. Om Vishwajananyai Namah"
-          },
-          {
-            "id": "la-ash-71",
-            "telugu": "71. ఓం తుష్ట్యై నమః",
-            "transliteration": "71. Om Tushtyai Namah"
-          },
-          {
-            "id": "la-ash-72",
-            "telugu": "72. ఓం దారిద్ర్యనాశిన్యై నమః",
-            "transliteration": "72. Om Daridryanashinyai Namah"
-          },
-          {
-            "id": "la-ash-73",
-            "telugu": "73. ఓం ప్రీతిపుష్కరిణ్యై నమః",
-            "transliteration": "73. Om Preetipushkarinyai Namah"
-          },
-          {
-            "id": "la-ash-74",
-            "telugu": "74. ఓం శాంతాయై నమః",
-            "transliteration": "74. Om Shantayai Namah"
-          },
-          {
-            "id": "la-ash-75",
-            "telugu": "75. ఓం శుక్లమాల్యాంబరాయై నమః",
-            "transliteration": "75. Om Shuklamalyambarayai Namah"
-          },
-          {
-            "id": "la-ash-76",
-            "telugu": "76. ఓం శ్రియై నమః",
-            "transliteration": "76. Om Shriyai Namah"
-          },
-          {
-            "id": "la-ash-77",
-            "telugu": "77. ఓం భాస్కర్యై నమః",
-            "transliteration": "77. Om Bhaskaryai Namah"
-          },
-          {
-            "id": "la-ash-78",
-            "telugu": "78. ఓం బిల్వనిలయాయై నమః",
-            "transliteration": "78. Om Bilvanilayayai Namah"
-          },
-          {
-            "id": "la-ash-79",
-            "telugu": "79. ఓం వరారోహాయై నమః",
-            "transliteration": "79. Om Vararohayai Namah"
-          },
-          {
-            "id": "la-ash-80",
-            "telugu": "80. ఓం యశస్విన్యై నమః",
-            "transliteration": "80. Om Yashaswinyai Namah"
-          },
-          {
-            "id": "la-ash-81",
-            "telugu": "81. ఓం వసుంధరాయై నమః",
-            "transliteration": "81. Om Vasundharayai Namah"
-          },
-          {
-            "id": "la-ash-82",
-            "telugu": "82. ఓం ఉదారాంగాయై నమః",
-            "transliteration": "82. Om Udarangayai Namah"
-          },
-          {
-            "id": "la-ash-83",
-            "telugu": "83. ఓం హరిణ్యై నమః",
-            "transliteration": "83. Om Harinyai Namah"
-          },
-          {
-            "id": "la-ash-84",
-            "telugu": "84. ఓం హేమమాలిన్యై నమః",
-            "transliteration": "84. Om Hemamalinyai Namah"
-          },
-          {
-            "id": "la-ash-85",
-            "telugu": "85. ఓం ధనధాన్యకర్యై నమః",
-            "transliteration": "85. Om Dhanadhanyakaryai Namah"
-          },
-          {
-            "id": "la-ash-86",
-            "telugu": "86. ఓం సిద్ధయే నమః",
-            "transliteration": "86. Om Siddhaye Namah"
-          },
-          {
-            "id": "la-ash-87",
-            "telugu": "87. ఓం స్త్రైణసౌమ్యాయై నమః",
-            "transliteration": "87. Om Strainasaumyayai Namah"
-          },
-          {
-            "id": "la-ash-88",
-            "telugu": "88. ఓం శుభప్రదాయై నమః",
-            "transliteration": "88. Om Shubhapradayai Namah"
-          },
-          {
-            "id": "la-ash-89",
-            "telugu": "89. ఓం నృపవేశ్మగతానందాయై నమః",
-            "transliteration": "89. Om Nripaveshmagatanandayai Namah"
-          },
-          {
-            "id": "la-ash-90",
-            "telugu": "90. ఓం వరలక్ష్మ్యై నమః",
-            "transliteration": "90. Om Varalakshmyai Namah"
-          },
-          {
-            "id": "la-ash-91",
-            "telugu": "91. ఓం వసుప్రదాయై నమః",
-            "transliteration": "91. Om Vasupradayai Namah"
-          },
-          {
-            "id": "la-ash-92",
-            "telugu": "92. ఓం శుభాయై నమః",
-            "transliteration": "92. Om Shubhayai Namah"
-          },
-          {
-            "id": "la-ash-93",
-            "telugu": "93. ఓం హిరణ్యప్రాకారాయై నమః",
-            "transliteration": "93. Om Hiranyaprakarayai Namah"
-          },
-          {
-            "id": "la-ash-94",
-            "telugu": "94. ఓం సముద్రతనయాయై నమః",
-            "transliteration": "94. Om Samudratanayayai Namah"
-          },
-          {
-            "id": "la-ash-95",
-            "telugu": "95. ఓం జయాయై నమః",
-            "transliteration": "95. Om Jayayai Namah"
-          },
-          {
-            "id": "la-ash-96",
-            "telugu": "96. ఓం మంగళాదేవ్యై నమః",
-            "transliteration": "96. Om Mangaladevyai Namah"
-          },
-          {
-            "id": "la-ash-97",
-            "telugu": "97. ఓం విష్ణువక్షఃస్థలస్థితాయై నమః",
-            "transliteration": "97. Om Vishnuvakshassthalasthitayai Namah"
-          },
-          {
-            "id": "la-ash-98",
-            "telugu": "98. ఓం విష్ణుపత్న్యై నమః",
-            "transliteration": "98. Om Vishnupatnyai Namah"
-          },
-          {
-            "id": "la-ash-99",
-            "telugu": "99. ఓం ప్రసన్నాక్ష్యై నమః",
-            "transliteration": "99. Om Prasannakshyai Namah"
-          },
-          {
-            "id": "la-ash-100",
-            "telugu": "100. ఓం నారాయణసమాశ్రితాయై నమః",
-            "transliteration": "100. Om Narayanasamashritayai Namah"
-          },
-          {
-            "id": "la-ash-101",
-            "telugu": "101. ఓం దారిద్ర్యధ్వంసిన్యై నమః",
-            "transliteration": "101. Om Daridryadhwansinyai Namah"
-          },
-          {
-            "id": "la-ash-102",
-            "telugu": "102. ఓం దేవ్యై నమః",
-            "transliteration": "102. Om Devyai Namah"
-          },
-          {
-            "id": "la-ash-103",
-            "telugu": "103. ఓం సర్వోపద్రవవారిణ్యై నమః",
-            "transliteration": "103. Om Sarvopadravavarinyai Namah"
-          },
-          {
-            "id": "la-ash-104",
-            "telugu": "104. ఓం నవదుర్గాయై నమః",
-            "transliteration": "104. Om Navadurgayai Namah"
-          },
-          {
-            "id": "la-ash-105",
-            "telugu": "105. ఓం మహాకాళ్యై నమః",
-            "transliteration": "105. Om Mahakalyai Namah"
-          },
-          {
-            "id": "la-ash-106",
-            "telugu": "106. ఓం బ్రహ్మవిష్ణుశివాత్మికాయై నమః",
-            "transliteration": "106. Om Brahmavishnushivatmikayai Namah"
-          },
-          {
-            "id": "la-ash-107",
-            "telugu": "107. ఓం త్రికాలజ్ఞానసంపన్నాయై నమః",
-            "transliteration": "107. Om Trikalajnanasampannayai Namah"
-          },
-          {
-            "id": "la-ash-108",
-            "telugu": "108. ఓం భువనేశ్వర్యై నమః",
-            "transliteration": "108. Om Bhuvaneshvaryai Namah"
-          }
-        ]
-      }
     ]
   },
   // 16. MAHALAKSHMI ASHTAKAM
